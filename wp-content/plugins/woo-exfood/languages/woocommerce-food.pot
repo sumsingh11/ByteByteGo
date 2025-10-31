@@ -1,0 +1,4720 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Food\n"
+"POT-Creation-Date: 2024-01-09 09:39+0700\n"
+"PO-Revision-Date: 2024-01-09 09:40+0700\n"
+"Last-Translator: \n"
+"Language-Team: Ex Themes\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.5.7\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: woo-exfood/woo-food.php:27
+msgid ""
+"WooCommerce is Required to WooCommerce Food plugin work, please install or "
+"activate WooCommerce plugin"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:14
+#: woo-exfood/admin/class-food-taxonomy.php:15
+#: woo-exfood/admin/class-food-taxonomy.php:16
+msgid "Food Menu"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:17
+msgid "All Menu"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:18
+msgid "Parent Menu"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:19
+msgid "Parent Menu:"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:20
+#: woo-exfood/inc/food-by-date.php:14
+msgid "Edit Menu"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:21
+msgid "Update Menu"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:22
+#: woo-exfood/inc/food-by-date.php:12 woo-exfood/inc/food-by-date.php:13
+msgid "Add New Menu"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:23
+msgid "Food Menus"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:37
+#: woo-exfood/admin/class-food-taxonomy.php:38
+#: woo-exfood/admin/class-food-taxonomy.php:39
+#: woo-exfood/admin/functions.php:352 woo-exfood/admin/functions.php:761
+#: woo-exfood/admin/functions.php:778 woo-exfood/inc/functions.php:1977
+#: woo-exfood/inc/functions.php:2006 woo-exfood/inc/order-whatsapp.php:182
+#: woo-exfood/inc/woo-hook.php:801 woo-exfood/inc/woo-hook.php:984
+#: woo-exfood/inc/woo-hook.php:1050
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:128
+msgid "Location"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:40
+msgid "All Location"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:41
+msgid "Parent Location"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:42
+msgid "Parent Location:"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:43
+msgid "Edit Location"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:44
+msgid "Update Location"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:45
+msgid "Add New Location"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:46
+msgid "Food Locations"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:71
+#: woo-exfood/admin/inc/metadata-functions.php:315
+#: woo-exfood/inc/order-whatsapp.php:66
+msgid "Category Metabox"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:77
+msgid "Address"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:79
+msgid "Add full address of this location to calculate radius shipping"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:83
+msgid "Latitude and Longitude"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:85
+msgid ""
+"Physical address of your store location, you can see how to find physical "
+"address here: https://support.google.com/maps/answer/18539. Enter Latitude "
+"and Longitude, separated by a comma. Ex for London: 42.9869502,-81.243177"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:91
+#: woo-exfood/admin/inc/metadata-functions.php:1819
+msgid "Distance restrict (km)"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:93
+msgid ""
+"Enter number of kilometer to restrict delivery for this location, leave "
+"blank to use value from setting page"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:98
+#: woo-exfood/admin/inc/metadata-functions.php:977
+#: woo-exfood/admin/inc/metadata-functions.php:1525
+#: woo-exfood/admin/inc/metadata-functions.php:1669
+msgid "Minimum Order Amount required"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:100
+msgid "Set minimum amount required for this location"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:104
+#: woo-exfood/admin/inc/metadata-functions.php:1791
+#: woo-exfood/admin/inc/open-close-field.php:137
+#: woo-exfood/inc/order-whatsapp.php:143 woo-exfood/inc/shipping.php:685
+msgid "Shipping fee"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:105
+#: woo-exfood/admin/inc/metadata-functions.php:1792
+msgid "Set Shipping fee for delivery, enter number"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:111
+#: woo-exfood/admin/inc/metadata-functions.php:1798
+msgid "Minimum order amount to free shipping"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:112
+#: woo-exfood/admin/shortcode-builder.php:249
+#: woo-exfood/admin/shortcode-builder.php:324
+#: woo-exfood/admin/inc/metadata-functions.php:1799
+#: woo-exfood/inc/minmax-quantity.php:57 woo-exfood/inc/minmax-quantity.php:73
+#: woo-exfood/inc/woo-hook.php:88
+msgid "Enter number"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:118
+msgid "Email recipients"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:120
+msgid "Set email to get notification when user order food from this location"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:124
+msgid "Hide menu/category filter"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:126
+msgid "Select menu/category filter to hide from this location"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:141
+msgid "Advanced Date"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:142
+msgid ""
+"Enable/disable date, day for each location (Leave blank to use values from "
+"settings page)"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:154
+msgid "Rule {#}"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:155
+#: woo-exfood/admin/class-food-taxonomy.php:348
+#: woo-exfood/admin/inc/metadata-functions.php:1233
+#: woo-exfood/admin/inc/metadata-functions.php:1291
+#: woo-exfood/admin/inc/metadata-functions.php:1895
+#: woo-exfood/admin/inc/metadata-functions.php:1954
+#: woo-exfood/inc/food-by-date.php:100
+msgid "Add new"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:156
+#: woo-exfood/admin/class-food-taxonomy.php:349
+#: woo-exfood/admin/inc/metadata-functions.php:1234
+#: woo-exfood/admin/inc/metadata-functions.php:1292
+#: woo-exfood/admin/inc/metadata-functions.php:1896
+#: woo-exfood/admin/inc/metadata-functions.php:1955
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:236
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Types.php:408
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_File_Base.php:84
+#: woo-exfood/inc/food-by-date.php:101 woo-exfood/inc/tip.php:132
+msgid "Remove"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:165
+#: woo-exfood/admin/inc/metadata-functions.php:1299
+#: woo-exfood/admin/inc/metadata-functions.php:1733
+msgid "Shipping method"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:166
+msgid ""
+"Select Shipping method for this rule, select Default to apply for all methods"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:171
+#: woo-exfood/admin/shortcode-builder.php:224
+#: woo-exfood/admin/shortcode-builder.php:377
+#: woo-exfood/admin/shortcode-builder.php:436
+#: woo-exfood/admin/shortcode-builder.php:524
+#: woo-exfood/admin/shortcode-builder.php:564
+#: woo-exfood/admin/inc/metadata-functions.php:534
+#: woo-exfood/admin/inc/metadata-functions.php:696
+#: woo-exfood/admin/inc/metadata-functions.php:720
+#: woo-exfood/admin/inc/metadata-functions.php:732
+#: woo-exfood/admin/inc/metadata-functions.php:1305
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:173
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:230
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:406
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:340
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:377
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:388
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:430
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:467
+#: woo-exfood/inc/shortcodes/woo-food-list.php:392
+#: woo-exfood/inc/shortcodes/woo-food-list.php:446
+#: woo-exfood/inc/shortcodes/woo-food-list.php:495
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:232
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:418
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:467
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:145
+#: woo-exfood/inc/shortcodes/woo-food-table.php:444
+#: woo-exfood/inc/shortcodes/woo-food-table.php:486
+#: woo-exfood/inc/shortcodes/woo-food-table.php:535
+msgid "Default"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:172
+#: woo-exfood/admin/inc/metadata-functions.php:1306
+#: woo-exfood/admin/inc/metadata-functions.php:1741
+msgid "Only Takeaway"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:173
+#: woo-exfood/admin/inc/metadata-functions.php:1307
+#: woo-exfood/admin/inc/metadata-functions.php:1742
+msgid "Only Delivery"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:174
+#: woo-exfood/admin/inc/metadata-functions.php:1308
+msgid "Only Dine-in"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:178
+#: woo-exfood/admin/inc/metadata-functions.php:882
+#: woo-exfood/admin/inc/metadata-functions.php:1470
+#: woo-exfood/admin/inc/metadata-functions.php:1594
+msgid "Disable dates"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:179
+#: woo-exfood/admin/inc/metadata-functions.php:883
+msgid "Disable special Delivery Date"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:188
+#: woo-exfood/admin/inc/metadata-functions.php:892
+msgid "Enable Special delivery dates"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:189
+#: woo-exfood/admin/inc/metadata-functions.php:893
+msgid ""
+"Add dates to allow user only can select these special Delivery Dates (only "
+"support display delivery date in Select box)"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:198
+#: woo-exfood/admin/inc/metadata-functions.php:902
+#: woo-exfood/admin/inc/metadata-functions.php:1490
+#: woo-exfood/admin/inc/metadata-functions.php:1614
+msgid "Disable days"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:199
+#: woo-exfood/admin/inc/metadata-functions.php:903
+msgid "Disable special Day Delivery"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:203
+#: woo-exfood/admin/class-food-taxonomy.php:238
+#: woo-exfood/admin/inc/metadata-functions.php:907
+#: woo-exfood/admin/inc/metadata-functions.php:1132
+#: woo-exfood/admin/inc/metadata-functions.php:1375
+#: woo-exfood/admin/inc/metadata-functions.php:1495
+#: woo-exfood/admin/inc/metadata-functions.php:1619
+#: woo-exfood/inc/food-by-date.php:215
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:86
+msgid "Monday"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:204
+#: woo-exfood/admin/class-food-taxonomy.php:251
+#: woo-exfood/admin/inc/metadata-functions.php:908
+#: woo-exfood/admin/inc/metadata-functions.php:1145
+#: woo-exfood/admin/inc/metadata-functions.php:1381
+#: woo-exfood/admin/inc/metadata-functions.php:1496
+#: woo-exfood/admin/inc/metadata-functions.php:1620
+#: woo-exfood/inc/food-by-date.php:221
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:88
+msgid "Tuesday"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:205
+#: woo-exfood/admin/class-food-taxonomy.php:264
+#: woo-exfood/admin/inc/metadata-functions.php:909
+#: woo-exfood/admin/inc/metadata-functions.php:1158
+#: woo-exfood/admin/inc/metadata-functions.php:1387
+#: woo-exfood/admin/inc/metadata-functions.php:1497
+#: woo-exfood/admin/inc/metadata-functions.php:1621
+#: woo-exfood/inc/food-by-date.php:227
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:90
+msgid "Wednesday"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:206
+#: woo-exfood/admin/class-food-taxonomy.php:277
+#: woo-exfood/admin/inc/metadata-functions.php:910
+#: woo-exfood/admin/inc/metadata-functions.php:1171
+#: woo-exfood/admin/inc/metadata-functions.php:1393
+#: woo-exfood/admin/inc/metadata-functions.php:1498
+#: woo-exfood/admin/inc/metadata-functions.php:1622
+#: woo-exfood/inc/food-by-date.php:233
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:92
+msgid "Thursday"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:207
+#: woo-exfood/admin/class-food-taxonomy.php:290
+#: woo-exfood/admin/inc/metadata-functions.php:911
+#: woo-exfood/admin/inc/metadata-functions.php:1184
+#: woo-exfood/admin/inc/metadata-functions.php:1399
+#: woo-exfood/admin/inc/metadata-functions.php:1499
+#: woo-exfood/admin/inc/metadata-functions.php:1623
+#: woo-exfood/inc/food-by-date.php:239
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:94
+msgid "Friday"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:208
+#: woo-exfood/admin/class-food-taxonomy.php:304
+#: woo-exfood/admin/inc/metadata-functions.php:912
+#: woo-exfood/admin/inc/metadata-functions.php:1198
+#: woo-exfood/admin/inc/metadata-functions.php:1405
+#: woo-exfood/admin/inc/metadata-functions.php:1500
+#: woo-exfood/admin/inc/metadata-functions.php:1624
+#: woo-exfood/inc/food-by-date.php:245
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:96
+msgid "Saturday"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:209
+#: woo-exfood/admin/class-food-taxonomy.php:318
+#: woo-exfood/admin/inc/metadata-functions.php:913
+#: woo-exfood/admin/inc/metadata-functions.php:1212
+#: woo-exfood/admin/inc/metadata-functions.php:1411
+#: woo-exfood/admin/inc/metadata-functions.php:1501
+#: woo-exfood/admin/inc/metadata-functions.php:1625
+#: woo-exfood/inc/food-by-date.php:251
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:98
+msgid "Sunday"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:218
+#: woo-exfood/admin/inc/metadata-functions.php:1091
+#: woo-exfood/admin/inc/metadata-functions.php:1097
+msgid "Opening and Closing time"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:219
+msgid "Leave blank to use values from settings page"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:225
+msgid "Closed?"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:226
+msgid "Select yes to set this location is closed"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:232
+#: woo-exfood/admin/shortcode-builder.php:364
+#: woo-exfood/admin/shortcode-builder.php:397
+#: woo-exfood/admin/shortcode-builder.php:410
+#: woo-exfood/admin/shortcode-builder.php:450
+#: woo-exfood/admin/shortcode-builder.php:462
+#: woo-exfood/admin/shortcode-builder.php:478
+#: woo-exfood/admin/shortcode-builder.php:498
+#: woo-exfood/admin/shortcode-builder.php:511
+#: woo-exfood/admin/shortcode-builder.php:526
+#: woo-exfood/admin/shortcode-builder.php:538
+#: woo-exfood/admin/shortcode-builder.php:551
+#: woo-exfood/admin/inc/metadata-functions.php:201
+#: woo-exfood/admin/inc/metadata-functions.php:522
+#: woo-exfood/admin/inc/metadata-functions.php:547
+#: woo-exfood/admin/inc/metadata-functions.php:560
+#: woo-exfood/admin/inc/metadata-functions.php:572
+#: woo-exfood/admin/inc/metadata-functions.php:600
+#: woo-exfood/admin/inc/metadata-functions.php:614
+#: woo-exfood/admin/inc/metadata-functions.php:639
+#: woo-exfood/admin/inc/metadata-functions.php:652
+#: woo-exfood/admin/inc/metadata-functions.php:672
+#: woo-exfood/admin/inc/metadata-functions.php:684
+#: woo-exfood/admin/inc/metadata-functions.php:708
+#: woo-exfood/admin/inc/metadata-functions.php:958
+#: woo-exfood/admin/inc/metadata-functions.php:1117
+#: woo-exfood/admin/inc/metadata-functions.php:1511
+#: woo-exfood/admin/inc/metadata-functions.php:1655
+#: woo-exfood/admin/inc/metadata-functions.php:1752
+#: woo-exfood/admin/inc/metadata-functions.php:1763
+#: woo-exfood/admin/inc/metadata-functions.php:1884
+#: woo-exfood/admin/inc/metadata-functions.php:2069
+#: woo-exfood/inc/order-whatsapp.php:44 woo-exfood/inc/tip.php:27
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:146
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:175
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:188
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:291
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:316
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:328
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:342
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:353
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:365
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:379
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:376
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:408
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:419
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:432
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:443
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:455
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:469
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:480
+#: woo-exfood/inc/shortcodes/woo-food-list.php:380
+#: woo-exfood/inc/shortcodes/woo-food-list.php:412
+#: woo-exfood/inc/shortcodes/woo-food-list.php:435
+#: woo-exfood/inc/shortcodes/woo-food-list.php:448
+#: woo-exfood/inc/shortcodes/woo-food-list.php:459
+#: woo-exfood/inc/shortcodes/woo-food-list.php:471
+#: woo-exfood/inc/shortcodes/woo-food-list.php:483
+#: woo-exfood/inc/shortcodes/woo-food-list.php:497
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:280
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:407
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:420
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:443
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:455
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:469
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:156
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:147
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:159
+#: woo-exfood/inc/shortcodes/woo-food-table.php:408
+#: woo-exfood/inc/shortcodes/woo-food-table.php:432
+#: woo-exfood/inc/shortcodes/woo-food-table.php:464
+#: woo-exfood/inc/shortcodes/woo-food-table.php:475
+#: woo-exfood/inc/shortcodes/woo-food-table.php:488
+#: woo-exfood/inc/shortcodes/woo-food-table.php:499
+#: woo-exfood/inc/shortcodes/woo-food-table.php:511
+#: woo-exfood/inc/shortcodes/woo-food-table.php:523
+#: woo-exfood/inc/shortcodes/woo-food-table.php:537
+msgid "No"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:233
+#: woo-exfood/admin/shortcode-builder.php:365
+#: woo-exfood/admin/shortcode-builder.php:398
+#: woo-exfood/admin/shortcode-builder.php:411
+#: woo-exfood/admin/shortcode-builder.php:451
+#: woo-exfood/admin/shortcode-builder.php:463
+#: woo-exfood/admin/shortcode-builder.php:479
+#: woo-exfood/admin/shortcode-builder.php:499
+#: woo-exfood/admin/shortcode-builder.php:512
+#: woo-exfood/admin/shortcode-builder.php:525
+#: woo-exfood/admin/shortcode-builder.php:539
+#: woo-exfood/admin/shortcode-builder.php:552
+#: woo-exfood/admin/shortcode-builder.php:565
+#: woo-exfood/admin/inc/metadata-functions.php:202
+#: woo-exfood/admin/inc/metadata-functions.php:523
+#: woo-exfood/admin/inc/metadata-functions.php:548
+#: woo-exfood/admin/inc/metadata-functions.php:561
+#: woo-exfood/admin/inc/metadata-functions.php:573
+#: woo-exfood/admin/inc/metadata-functions.php:601
+#: woo-exfood/admin/inc/metadata-functions.php:615
+#: woo-exfood/admin/inc/metadata-functions.php:640
+#: woo-exfood/admin/inc/metadata-functions.php:653
+#: woo-exfood/admin/inc/metadata-functions.php:673
+#: woo-exfood/admin/inc/metadata-functions.php:685
+#: woo-exfood/admin/inc/metadata-functions.php:709
+#: woo-exfood/admin/inc/metadata-functions.php:959
+#: woo-exfood/admin/inc/metadata-functions.php:1118
+#: woo-exfood/admin/inc/metadata-functions.php:1512
+#: woo-exfood/admin/inc/metadata-functions.php:1656
+#: woo-exfood/admin/inc/metadata-functions.php:1753
+#: woo-exfood/admin/inc/metadata-functions.php:1764
+#: woo-exfood/admin/inc/metadata-functions.php:1885
+#: woo-exfood/admin/inc/metadata-functions.php:2070
+#: woo-exfood/inc/order-whatsapp.php:45 woo-exfood/inc/tip.php:28
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:147
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:176
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:189
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:292
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:317
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:329
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:341
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:354
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:366
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:378
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:377
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:409
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:420
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:431
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:444
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:456
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:468
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:481
+#: woo-exfood/inc/shortcodes/woo-food-list.php:381
+#: woo-exfood/inc/shortcodes/woo-food-list.php:413
+#: woo-exfood/inc/shortcodes/woo-food-list.php:436
+#: woo-exfood/inc/shortcodes/woo-food-list.php:447
+#: woo-exfood/inc/shortcodes/woo-food-list.php:460
+#: woo-exfood/inc/shortcodes/woo-food-list.php:472
+#: woo-exfood/inc/shortcodes/woo-food-list.php:484
+#: woo-exfood/inc/shortcodes/woo-food-list.php:496
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:281
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:408
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:419
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:444
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:456
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:468
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:157
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:146
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:158
+#: woo-exfood/inc/shortcodes/woo-food-table.php:409
+#: woo-exfood/inc/shortcodes/woo-food-table.php:433
+#: woo-exfood/inc/shortcodes/woo-food-table.php:465
+#: woo-exfood/inc/shortcodes/woo-food-table.php:476
+#: woo-exfood/inc/shortcodes/woo-food-table.php:487
+#: woo-exfood/inc/shortcodes/woo-food-table.php:500
+#: woo-exfood/inc/shortcodes/woo-food-table.php:512
+#: woo-exfood/inc/shortcodes/woo-food-table.php:524
+#: woo-exfood/inc/shortcodes/woo-food-table.php:536
+msgid "Yes"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:335
+#: woo-exfood/admin/inc/metadata-functions.php:1870
+msgid "Shipping fee by km"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:336
+msgid "Leave blank to use value from setting page"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:344
+#: woo-exfood/admin/inc/metadata-functions.php:1892
+msgid "Set shipping fee by km, leave blank to use default shipping fee above"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:347
+#: woo-exfood/admin/inc/metadata-functions.php:1894
+msgid "Shipping fee by km {#}"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:357
+#: woo-exfood/admin/inc/metadata-functions.php:1904
+msgid "Max number of km"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:364
+#: woo-exfood/admin/inc/metadata-functions.php:1910
+#: woo-exfood/admin/inc/metadata-functions.php:1969
+msgid "Fee"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:371
+#: woo-exfood/admin/inc/metadata-functions.php:1916
+#: woo-exfood/admin/inc/metadata-functions.php:1975
+msgid "Free if total amount reach"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:378
+#: woo-exfood/admin/inc/metadata-functions.php:1922
+#: woo-exfood/admin/inc/metadata-functions.php:1981
+msgid "Minimum amount required"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:388
+#: woo-exfood/admin/inc/metadata-functions.php:1782
+msgid "Postcodes"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:390
+msgid ""
+"Enter list of your Postcodes here, separated by a comma, leave blank to use "
+"default postcodes from settings page"
+msgstr ""
+
+#: woo-exfood/admin/class-food-taxonomy.php:397
+#: woo-exfood/admin/inc/metadata-functions.php:322
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:403
+msgid "Order Menu"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:21
+#: woo-exfood/admin/shortcode-builder.php:138
+msgid "Type"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:22
+#: woo-exfood/admin/shortcode-builder.php:155
+msgid "Shortcode"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:23
+msgid "Publish date"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:43
+#: woo-exfood/admin/shortcode-builder.php:294
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:245
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:306
+#: woo-exfood/inc/shortcodes/woo-food-list.php:310
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:325
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:133
+#: woo-exfood/inc/shortcodes/woo-food-table.php:350
+msgid "ID"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:72
+msgid "CT Order"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:265
+#, php-format
+msgid ""
+"There is a new version of WooComemrce Food available. %1$s View details %2$s "
+"and please check how to update plugin %3$s here%4$s."
+msgstr ""
+
+#: woo-exfood/admin/functions.php:343 woo-exfood/admin/functions.php:738
+#: woo-exfood/inc/functions.php:1994 woo-exfood/inc/order-whatsapp.php:173
+#: woo-exfood/inc/woo-hook.php:796 woo-exfood/inc/woo-hook.php:945
+#: woo-exfood/inc/woo-hook.php:1014
+msgid "Order method"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:345 woo-exfood/inc/functions.php:2100
+msgid "Delivery time"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:361 woo-exfood/admin/functions.php:444
+#: woo-exfood/admin/functions.php:745
+#: woo-exfood/admin/inc/metadata-functions.php:768
+#: woo-exfood/admin/inc/metadata-functions.php:1454
+#: woo-exfood/inc/coupon-restrict.php:16 woo-exfood/inc/food-by-date.php:184
+#: woo-exfood/inc/functions.php:1992 woo-exfood/inc/order-whatsapp.php:172
+#: woo-exfood/inc/shipping.php:432 woo-exfood/inc/shipping.php:1412
+#: woo-exfood/inc/woo-hook.php:795 woo-exfood/inc/woo-hook.php:941
+#: woo-exfood/inc/woo-hook.php:1011
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:292
+msgid "Takeaway"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:361 woo-exfood/admin/functions.php:447
+#: woo-exfood/admin/functions.php:748 woo-exfood/inc/coupon-restrict.php:16
+#: woo-exfood/inc/functions.php:1992 woo-exfood/inc/order-whatsapp.php:172
+#: woo-exfood/inc/shipping.php:438 woo-exfood/inc/shipping.php:1412
+#: woo-exfood/inc/woo-hook.php:795 woo-exfood/inc/woo-hook.php:941
+#: woo-exfood/inc/woo-hook.php:1011
+msgid "Dine-in"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:361 woo-exfood/admin/functions.php:441
+#: woo-exfood/admin/functions.php:742 woo-exfood/inc/coupon-restrict.php:16
+#: woo-exfood/inc/food-by-date.php:184 woo-exfood/inc/functions.php:1992
+#: woo-exfood/inc/order-whatsapp.php:172 woo-exfood/inc/shipping.php:425
+#: woo-exfood/inc/shipping.php:1412 woo-exfood/inc/woo-hook.php:795
+#: woo-exfood/inc/woo-hook.php:941 woo-exfood/inc/woo-hook.php:1011
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:284
+msgid "Delivery"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:391 woo-exfood/admin/functions.php:781
+msgid "Select delivery date"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:427
+msgid "All Time slots"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:439
+msgid "All Shipping methods"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:461 woo-exfood/admin/functions.php:740
+#: woo-exfood/admin/functions.php:765 woo-exfood/admin/functions.php:901
+#: woo-exfood/inc/food-by-date.php:343 woo-exfood/inc/food-by-date.php:353
+#: woo-exfood/inc/food-by-date.php:964 woo-exfood/inc/functions.php:1391
+#: woo-exfood/inc/functions.php:1564 woo-exfood/inc/functions.php:2320
+#: woo-exfood/inc/functions.php:2334 woo-exfood/inc/shipping.php:313
+msgid "-- Select --"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:739 woo-exfood/inc/functions.php:2029
+#: woo-exfood/inc/functions.php:2077 woo-exfood/inc/functions.php:2133
+msgid "Delivery Date"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:739 woo-exfood/inc/functions.php:2037
+#: woo-exfood/inc/functions.php:2079 woo-exfood/inc/functions.php:2138
+msgid "Pickup Date"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:739
+#: woo-exfood/admin/shortcode-builder.php:291
+#: woo-exfood/inc/food-by-date.php:54 woo-exfood/inc/functions.php:2041
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:243
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:303
+#: woo-exfood/inc/shortcodes/woo-food-list.php:308
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:322
+#: woo-exfood/inc/shortcodes/woo-food-table.php:348
+msgid "Date"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:739 woo-exfood/inc/functions.php:2030
+#: woo-exfood/inc/functions.php:2134
+msgid "Delivery Time"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:739 woo-exfood/inc/functions.php:2038
+#: woo-exfood/inc/functions.php:2139
+msgid "Pickup Time"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:739
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:221
+#: woo-exfood/inc/functions.php:2042
+msgid "Time"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:783
+msgid "Set delivery time"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:785 woo-exfood/inc/woo-hook.php:87
+#: woo-exfood/inc/woo-hook.php:104 woo-exfood/inc/woo-hook.php:804
+#: woo-exfood/inc/woo-hook.php:953 woo-exfood/inc/woo-hook.php:1022
+msgid "Number of person"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:785
+msgid "Set Number of person"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:886
+msgid "Location manager"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:889
+#: woo-exfood/admin/inc/metadata-functions.php:1360
+msgid "Locations"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:914
+msgid ""
+"Select locations to allow this user can manage order and product, leave "
+"blank to allow this user can manage all orders and products"
+msgstr ""
+
+#: woo-exfood/admin/functions.php:973 woo-exfood/inc/food-by-odmt.php:33
+msgid "You cannot add terms to this taxonomy"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:93
+#: woo-exfood/admin/shortcode-builder.php:94
+#: woo-exfood/admin/shortcode-builder.php:105
+#: woo-exfood/inc/food-by-date.php:11
+msgid "Shortcodes"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:95
+#: woo-exfood/admin/shortcode-builder.php:96
+msgid "Add New Shortcodes"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:97
+msgid "Edit Shortcodes"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:98
+msgid "New Shortcode"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:99
+msgid "Shortcodes builder"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:100
+msgid "View Shortcodes"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:101
+msgid "Search Shortcodes"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:102
+msgid "No Shortcode found"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:103
+msgid "No Shortcode found in Trash"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:133
+msgid "Shortcode type"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:139
+msgid "Select type of shortcode"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:145
+#: woo-exfood/admin/shortcode-builder.php:178
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:185
+msgid "Grid"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:146
+#: woo-exfood/admin/shortcode-builder.php:179
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:188
+msgid "Table"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:147
+#: woo-exfood/admin/shortcode-builder.php:180
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:186
+msgid "List"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:148
+msgid "Carousel"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:149
+msgid "Menu Group"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:156
+msgid ""
+"Copy this shortcode and paste it into your post, page, or text widget "
+"content:"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:167
+msgid "Shortcode Option"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:171
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:182
+msgid "Layout"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:172
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:190
+msgid "Select Layout of Menu group"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:185
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:174
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:227
+#: woo-exfood/inc/shortcodes/woo-food-list.php:234
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:196
+#: woo-exfood/inc/shortcodes/woo-food-table.php:289
+msgid "Style"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:186
+msgid "Select style of shortcode"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:193
+#: woo-exfood/admin/shortcode-builder.php:225
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:177
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:230
+#: woo-exfood/inc/shortcodes/woo-food-list.php:237
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:199
+msgid "1"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:194
+#: woo-exfood/admin/shortcode-builder.php:226
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:178
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:231
+#: woo-exfood/inc/shortcodes/woo-food-list.php:238
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:200
+msgid "2"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:195
+#: woo-exfood/admin/shortcode-builder.php:227
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:179
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:232
+#: woo-exfood/inc/shortcodes/woo-food-list.php:239
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:201
+msgid "3"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:196
+#: woo-exfood/admin/shortcode-builder.php:228
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:180
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:233
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:202
+msgid "4"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:201
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:241
+#: woo-exfood/inc/shortcodes/woo-food-list.php:247
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:210
+msgid "Columns"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:202
+msgid "Select Columns of shortcode"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:209
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:248
+#: woo-exfood/inc/shortcodes/woo-food-list.php:250
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:213
+msgid "1 column"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:210
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:244
+#: woo-exfood/inc/shortcodes/woo-food-list.php:251
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:214
+msgid "2 columns"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:211
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:245
+#: woo-exfood/inc/shortcodes/woo-food-list.php:252
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:215
+msgid "3 columns"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:212
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:246
+#: woo-exfood/inc/shortcodes/woo-food-list.php:253
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:216
+msgid "4 columns"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:213
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:247
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:217
+msgid "5 columns"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:217
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:229
+msgid "Heading style"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:218
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:239
+msgid "Select Heading style"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:229
+msgid "5"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:234
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:187
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:255
+#: woo-exfood/inc/shortcodes/woo-food-list.php:260
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:244
+#: woo-exfood/inc/shortcodes/woo-food-table.php:300
+msgid "Count"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:235
+msgid "Number of posts"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:241
+msgid "Posts per page"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:242
+msgid "Number items per page"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:248
+msgid "Number items visible"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:255
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:211
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:271
+#: woo-exfood/inc/shortcodes/woo-food-list.php:276
+#: woo-exfood/inc/shortcodes/woo-food-table.php:316
+msgid "IDs"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:256
+msgid "Specify post IDs to retrieve"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:262
+#: woo-exfood/inc/food-by-date.php:50
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:219
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:279
+#: woo-exfood/inc/shortcodes/woo-food-list.php:284
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:268
+#: woo-exfood/inc/shortcodes/woo-food-table.php:209
+#: woo-exfood/inc/shortcodes/woo-food-table.php:324
+msgid "Menu"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:263
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:222
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:282
+#: woo-exfood/inc/shortcodes/woo-food-list.php:287
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:271
+#: woo-exfood/inc/shortcodes/woo-food-table.php:327
+msgid "List of cat ID (or slug), separated by a comma"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:270
+#: woo-exfood/inc/functions.php:1253 woo-exfood/inc/functions.php:1278
+#: woo-exfood/inc/functions.php:1292
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:228
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:288
+#: woo-exfood/inc/shortcodes/woo-food-list.php:293
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:307
+#: woo-exfood/inc/shortcodes/woo-food-table.php:333
+#: woo-exfood/templates/content-shortcodes/content-grid-3.php:27
+msgid "Order"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:278
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:231
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:291
+#: woo-exfood/inc/shortcodes/woo-food-list.php:296
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:310
+#: woo-exfood/inc/shortcodes/woo-food-table.php:336
+msgid "DESC"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:279
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:232
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:292
+#: woo-exfood/inc/shortcodes/woo-food-list.php:297
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:311
+#: woo-exfood/inc/shortcodes/woo-food-table.php:337
+msgid "ASC"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:283
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:240
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:300
+#: woo-exfood/inc/shortcodes/woo-food-list.php:305
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:319
+#: woo-exfood/inc/shortcodes/woo-food-table.php:345
+msgid "Order by"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:292
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:244
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:304
+#: woo-exfood/inc/shortcodes/woo-food-list.php:309
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:323
+#: woo-exfood/inc/shortcodes/woo-food-table.php:349
+msgid "Custom order field"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:293
+#: woo-exfood/inc/functions.php:1023
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:305
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:324
+msgid "Sale"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:295
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:246
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:307
+#: woo-exfood/inc/shortcodes/woo-food-list.php:311
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:326
+#: woo-exfood/inc/shortcodes/woo-food-table.php:351
+msgid "Author"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:296 woo-exfood/inc/tip.php:46
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:247
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:308
+#: woo-exfood/inc/shortcodes/woo-food-list.php:312
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:327
+#: woo-exfood/inc/shortcodes/woo-food-table.php:352
+msgid "Title"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:297
+#: woo-exfood/admin/inc/metadata-functions.php:175
+#: woo-exfood/admin/inc/metadata-functions.php:238
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:113
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:248
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:309
+#: woo-exfood/inc/shortcodes/woo-food-list.php:313
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:328
+#: woo-exfood/inc/shortcodes/woo-food-table.php:203
+#: woo-exfood/inc/shortcodes/woo-food-table.php:353
+#: woo-exfood/templates/content-shortcodes/content-review.php:37
+msgid "Name"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:298
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:249
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:310
+#: woo-exfood/inc/shortcodes/woo-food-list.php:314
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:329
+#: woo-exfood/inc/shortcodes/woo-food-table.php:354
+msgid "Modified"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:299
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:250
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:311
+#: woo-exfood/inc/shortcodes/woo-food-list.php:315
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:330
+#: woo-exfood/inc/shortcodes/woo-food-table.php:355
+msgid "Parent"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:300
+msgid "Rand"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:301
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:252
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:313
+#: woo-exfood/inc/shortcodes/woo-food-list.php:317
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:332
+#: woo-exfood/inc/shortcodes/woo-food-table.php:357
+msgid "Menu order"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:302
+#: woo-exfood/admin/shortcode-builder.php:316
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:253
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:271
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:314
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:332
+#: woo-exfood/inc/shortcodes/woo-food-list.php:318
+#: woo-exfood/inc/shortcodes/woo-food-list.php:336
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:333
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:351
+#: woo-exfood/inc/shortcodes/woo-food-table.php:358
+#: woo-exfood/inc/shortcodes/woo-food-table.php:376
+msgid "Meta value"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:303
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:254
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:315
+#: woo-exfood/inc/shortcodes/woo-food-list.php:319
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:334
+#: woo-exfood/inc/shortcodes/woo-food-table.php:359
+msgid "Meta value num"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:304
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:255
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:316
+#: woo-exfood/inc/shortcodes/woo-food-list.php:320
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:335
+#: woo-exfood/inc/shortcodes/woo-food-table.php:360
+msgid "Post__in"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:305
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Field.php:1471
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Field.php:1475
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:256
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:317
+#: woo-exfood/inc/shortcodes/woo-food-list.php:321
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:336
+#: woo-exfood/inc/shortcodes/woo-food-table.php:361
+msgid "None"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:309
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:263
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:324
+#: woo-exfood/inc/shortcodes/woo-food-list.php:328
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:343
+#: woo-exfood/inc/shortcodes/woo-food-table.php:368
+msgid "Meta key"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:310
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:266
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:327
+#: woo-exfood/inc/shortcodes/woo-food-list.php:331
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:346
+#: woo-exfood/inc/shortcodes/woo-food-table.php:371
+msgid "Enter meta key to query"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:317
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:274
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:335
+#: woo-exfood/inc/shortcodes/woo-food-list.php:339
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:354
+#: woo-exfood/inc/shortcodes/woo-food-table.php:379
+msgid "Enter meta value to query"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:323
+msgid "Number of Excerpt"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:330
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:349
+#: woo-exfood/inc/shortcodes/woo-food-list.php:353
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:368
+#: woo-exfood/inc/shortcodes/woo-food-table.php:393
+msgid "Page navi"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:331
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:355
+#: woo-exfood/inc/shortcodes/woo-food-list.php:359
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:374
+#: woo-exfood/inc/shortcodes/woo-food-table.php:399
+msgid "Select type of page navigation"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:338
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:352
+#: woo-exfood/inc/shortcodes/woo-food-list.php:356
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:371
+#: woo-exfood/inc/shortcodes/woo-food-table.php:396
+msgid "Number"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:339 woo-exfood/inc/functions.php:389
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:353
+#: woo-exfood/inc/shortcodes/woo-food-list.php:357
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:372
+#: woo-exfood/inc/shortcodes/woo-food-table.php:397
+msgid "Load more"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:343
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:361
+#: woo-exfood/inc/shortcodes/woo-food-list.php:365
+#: woo-exfood/inc/shortcodes/woo-food-table.php:417
+msgid "Menu filter"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:344
+msgid "Select show or hide menu filter bar"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:351
+#: woo-exfood/admin/shortcode-builder.php:438
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:364
+#: woo-exfood/inc/shortcodes/woo-food-list.php:368
+#: woo-exfood/inc/shortcodes/woo-food-table.php:420
+msgid "Hide"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:352
+#: woo-exfood/admin/shortcode-builder.php:437
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:365
+#: woo-exfood/inc/shortcodes/woo-food-list.php:369
+#: woo-exfood/inc/shortcodes/woo-food-table.php:421
+msgid "Show"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:356
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:373
+#: woo-exfood/inc/shortcodes/woo-food-list.php:377
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:277
+#: woo-exfood/inc/shortcodes/woo-food-table.php:429
+msgid "Menu/Category count"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:357
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:379
+#: woo-exfood/inc/shortcodes/woo-food-list.php:383
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:283
+#: woo-exfood/inc/shortcodes/woo-food-table.php:435
+msgid "Select Yes to show menu/category count"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:369
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:385
+#: woo-exfood/inc/shortcodes/woo-food-list.php:389
+#: woo-exfood/inc/shortcodes/woo-food-table.php:441
+msgid "Menu filter style"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:370
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:391
+#: woo-exfood/inc/shortcodes/woo-food-list.php:395
+#: woo-exfood/inc/shortcodes/woo-food-table.php:447
+msgid "Select Menu filter style"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:378
+#: woo-exfood/admin/inc/metadata-functions.php:274
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:389
+#: woo-exfood/inc/shortcodes/woo-food-list.php:393
+#: woo-exfood/inc/shortcodes/woo-food-table.php:445
+msgid "Icon"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:382
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:396
+#: woo-exfood/inc/shortcodes/woo-food-list.php:400
+#: woo-exfood/inc/shortcodes/woo-food-table.php:452
+msgid "Active filter"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:383
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:399
+#: woo-exfood/inc/shortcodes/woo-food-list.php:403
+#: woo-exfood/inc/shortcodes/woo-food-table.php:455
+msgid "Enter slug of menu to active"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:389
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:404
+#: woo-exfood/inc/shortcodes/woo-food-list.php:408
+#: woo-exfood/inc/shortcodes/woo-food-table.php:460
+msgid "Order Menu Filter"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:390
+msgid "Order Menu Filter with custom order"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:402
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:415
+#: woo-exfood/inc/shortcodes/woo-food-list.php:431
+#: woo-exfood/inc/shortcodes/woo-food-table.php:471
+msgid "Hide 'All' Filter"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:403
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:417
+#: woo-exfood/inc/shortcodes/woo-food-list.php:433
+#: woo-exfood/inc/shortcodes/woo-food-table.php:473
+msgid "Select 'yes' to disalbe 'All' filter"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:415
+#: woo-exfood/inc/shortcodes/woo-food-list.php:420
+msgid "Menu filter Position"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:416
+#: woo-exfood/inc/shortcodes/woo-food-list.php:426
+msgid "Select posstion of menu filter"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:423
+#: woo-exfood/inc/shortcodes/woo-food-list.php:423
+msgid "Top"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:424
+#: woo-exfood/inc/shortcodes/woo-food-list.php:424
+msgid "Left"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:428
+msgid "Show Side cart"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:429
+msgid "Select show or hide side cart"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:442
+msgid "Enable Ajax Search"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:443
+msgid "Select yes to enable ajax search feature"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:455
+#: woo-exfood/inc/shortcodes/woo-food-table.php:405
+msgid "Live Sort"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:456
+#: woo-exfood/inc/shortcodes/woo-food-table.php:411
+msgid "Enable Live Sort"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:470
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:288
+msgid "Autoplay"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:471
+msgid "Enable Autoplay"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:483
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:300
+msgid "Autoplay Speed"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:484
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:307
+msgid "Autoplay Speed in milliseconds. Default:3000"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:490
+msgid "Loading effect"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:491
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:313
+msgid "Enable Loading effect"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:503
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:325
+msgid "Infinite"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:504
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:331
+msgid "Infinite loop sliding ( go to first item when end loop)"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:516
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:374
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:464
+#: woo-exfood/inc/shortcodes/woo-food-list.php:492
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:464
+#: woo-exfood/inc/shortcodes/woo-food-table.php:532
+msgid "Enable modal"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:517
+msgid "Enable modal details food info"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:530
+msgid "Featured food"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:531
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:350
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:452
+#: woo-exfood/inc/shortcodes/woo-food-list.php:468
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:440
+#: woo-exfood/inc/shortcodes/woo-food-table.php:508
+msgid "Show only Featured food"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:543
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:362
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:477
+#: woo-exfood/inc/shortcodes/woo-food-list.php:480
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:452
+#: woo-exfood/inc/shortcodes/woo-food-table.php:520
+msgid "Hide add to cart form"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:544
+msgid "Select Yes to hide add to cart form"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:556
+msgid "Popup order method"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:557
+msgid "Enable popup select order method"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:566
+msgid "no"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:570
+msgid "Image Size"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:571
+msgid "Leave blank to use default image size"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:577
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:386
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:488
+#: woo-exfood/inc/shortcodes/woo-food-list.php:504
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:476
+#: woo-exfood/inc/shortcodes/woo-food-mini-cart.php:35
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:166
+#: woo-exfood/inc/shortcodes/woo-food-table.php:544
+msgid "Class name"
+msgstr ""
+
+#: woo-exfood/admin/shortcode-builder.php:578
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:389
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:491
+#: woo-exfood/inc/shortcodes/woo-food-list.php:507
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:479
+#: woo-exfood/inc/shortcodes/woo-food-mini-cart.php:38
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:169
+#: woo-exfood/inc/shortcodes/woo-food-table.php:547
+msgid "add a class name and refer to it in custom CSS"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:13
+#: woo-exfood/admin/inc/global-info.php:19
+#: woo-exfood/admin/inc/global-info.php:25
+msgid "Global Food Info"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:14
+msgid "Food Info"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:15
+#: woo-exfood/admin/inc/global-info.php:16
+msgid "Add New Food Info"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:17
+msgid "Edit Food Info"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:18
+msgid "New Food Info"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:20
+msgid "View Food Info"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:21
+msgid "Search Food Info"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:22
+msgid "No Food Info found"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:23
+msgid "No Food Info found in Trash"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:50
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:73
+msgid "Categories"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:63
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:283
+msgid "Products"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:73
+msgid "Select product to apply this Food info"
+msgstr ""
+
+#: woo-exfood/admin/inc/global-info.php:109
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:103
+msgid "No Categories"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:70
+msgid "Food info"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:75
+#: woo-exfood/admin/inc/metadata-functions.php:701
+msgid "Global Food info"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:78
+msgid ""
+"Select Global Food info to apply for this product or you can create new with "
+"the custom fields below"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:87
+#: woo-exfood/inc/woo-hook.php:1483
+#: woo-exfood/templates/content-shortcodes/content-modal.php:110
+msgid "Protein"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:88
+#: woo-exfood/admin/inc/metadata-functions.php:95
+#: woo-exfood/admin/inc/metadata-functions.php:102
+#: woo-exfood/admin/inc/metadata-functions.php:109
+#: woo-exfood/admin/inc/metadata-functions.php:116
+#: woo-exfood/admin/inc/metadata-functions.php:123
+#: woo-exfood/admin/inc/metadata-functions.php:130
+msgid "Example: 50mg"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:94
+#: woo-exfood/inc/woo-hook.php:1486
+#: woo-exfood/templates/content-shortcodes/content-modal.php:113
+msgid "Calories"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:101
+#: woo-exfood/inc/woo-hook.php:1488
+#: woo-exfood/templates/content-shortcodes/content-modal.php:115
+msgid "Cholesterol"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:108
+#: woo-exfood/inc/woo-hook.php:1490
+#: woo-exfood/templates/content-shortcodes/content-modal.php:117
+msgid "Dietary fibre"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:115
+#: woo-exfood/inc/woo-hook.php:1492
+#: woo-exfood/templates/content-shortcodes/content-modal.php:119
+msgid "Sodium"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:122
+#: woo-exfood/inc/woo-hook.php:1494
+#: woo-exfood/templates/content-shortcodes/content-modal.php:121
+msgid "Carbohydrates"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:129
+#: woo-exfood/inc/woo-hook.php:1496
+#: woo-exfood/templates/content-shortcodes/content-modal.php:123
+msgid "Fat total"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:136
+msgid "Custom Price"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:137
+msgid "Enter anything to replace with price"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:144
+msgid "Custom Color"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:145
+msgid "Set custom color for this food"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:156
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:47
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:62
+msgid "Additional option"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:162
+msgid "Add additional food option to allow user can order with this food"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:165
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:103
+msgid "Option {#}"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:166
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:104
+msgid "Add Option"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:167
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:105
+msgid "Remove Option"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:181
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:121
+msgid "Option type"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:182
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:122
+msgid "Select type of this option"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:188
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:129
+msgid "Checkboxes"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:189
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:130
+msgid "Radio buttons"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:190
+#: woo-exfood/admin/inc/metadata-functions.php:626
+#: woo-exfood/admin/inc/metadata-functions.php:923
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:131
+msgid "Select box"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:194
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:138
+msgid "Required?"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:195
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:139
+msgid "Select this option is required or not"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:206
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:193
+msgid "Options"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:207
+msgid "Enter name of option and price separator by | Example: Option 1 | 100"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:212
+msgid "Name | Price"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:219
+msgid "Food Custom Info"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:225
+msgid "Add food info, example: Fat saturated... Or anything you want to show"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:228
+msgid "Food Info {#}"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:229
+msgid "Add Another Food info"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:230
+msgid "Remove Custom Food info"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:244
+msgid "Info"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:253
+msgid "Custom Label Icon"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:261
+msgid "Add label icon like spicy ..."
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:264
+msgid "Label Icon {#}"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:265
+msgid "Add Another Label Icon"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:266
+msgid "Remove Label Icon"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:287
+msgid "Add File"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:293
+msgid "Label name"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:299
+msgid "Background color"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:333
+msgid "Icon shortcode"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:335
+msgid "Add your icon shortcode to replace with Icon image"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:390
+#, php-format
+msgid "%s &mdash; Updated!"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:404
+msgid "Food Settings"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:410
+#: woo-exfood/admin/inc/metadata-functions.php:766
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:328
+msgid "General"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:424
+msgid "Main Color"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:425
+msgid "Choose Main Color for plugin"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:431
+msgid "Content Font Family"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:432
+msgid ""
+"Enter Google font-family name . For example, if you choose \"Source Sans Pro"
+"\" Google Font, enter Source Sans Pro"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:438
+msgid "Content Font Size"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:439
+msgid "Enter size of main font, default:13px, Ex: 14px"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:445
+msgid "Content Font Color"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:446
+msgid "Choose Content Font Color for plugin"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:452
+msgid "Heading Font Family"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:453
+#: woo-exfood/admin/inc/metadata-functions.php:474
+msgid ""
+"Enter Google font-family name. For example, if you choose \"Oswald\" Google "
+"Font, enter Oswald"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:459
+msgid "Heading Font Size"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:460
+msgid "Enter size of heading font, default: 20px, Ex: 22px"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:466
+msgid "Heading Font Color"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:467
+msgid "Choose Heading Font Color for plugin"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:473
+msgid "Price Font Family"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:480
+msgid "Price Font Size"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:481
+msgid "Enter size of Price font, default: 20px, Ex: 22px"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:487
+msgid "Price Font Color"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:488
+msgid "Choose Price Font Color for plugin"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:494
+msgid "Meta Font Family"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:495
+msgid ""
+"Enter Google font-family name. For example, if you choose \"Ubuntu\" Google "
+"Font, enter Ubuntu"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:501
+msgid "Meta Font Size"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:502
+msgid "Enter size of metadata font, default:13px, Ex: 12px"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:508
+msgid "Meta Font Color"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:509
+msgid "Choose Meta Font Color for plugin"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:515
+msgid "Disable Extra Options"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:516
+msgid "Select yes to disable default Extra Options"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:527
+msgid "Extra Options Style"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:528
+msgid "Select style of Extra Options"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:535
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:232
+msgid "Accordion"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:540
+msgid "RTL mode"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:541
+msgid "Enable RTL mode for RTL language"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:553
+msgid "Enable Food by location"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:554
+msgid ""
+"Select yes to enable Food by location ( You need to set each food for each "
+"location)"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:565
+msgid "Auto close popup after add item to cart"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:566
+msgid "Select yes close popup after add item to cart"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:577
+msgid "Popup location icon"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:578
+msgid "Select Icon for location popup, only work when enable popup location"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:593
+msgid "Food menu by order method"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:594
+msgid "This feature allow you can set food by each order method"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:607
+msgid "Food menu by date"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:608
+msgid ""
+"This feature allow you can create food menu by date and  user only can order "
+"food of current date"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:619
+msgid "Display menu date in"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:620
+msgid "This feature allow you can show date in select box or date picker"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:627
+#: woo-exfood/admin/inc/metadata-functions.php:924
+msgid "Calendar Picker"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:632
+msgid "Multi menus by date"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:633
+msgid ""
+"This feature allow you can create multi menus like Lunch or Breakfast or "
+"Dinner for each date"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:645
+msgid "Live total price"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:646
+msgid "Select yes to enable live update total price"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:657
+msgid "Open single product on popup"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:658
+msgid ""
+"Add your food menu page (contain food shortcode) link here to open default "
+"single product on popup instead of default single product page "
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:665
+msgid "Disable Min Max quantity feature"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:666
+msgid "Select yes to Disable Min Max quantity feature"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:677
+msgid "Save WooCommerce food fields into Order notes"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:678
+msgid ""
+"Save order method, date, time, location into Order notes if you want to "
+"display these informations on WooCommerce APP"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:689
+msgid "Modal/Popup style"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:690
+msgid "Select Modal/Popup food details style"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:697
+msgid "Modern"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:702
+msgid "Select Yes to enable Global Food info feature"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:713
+msgid "Mini cart template"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:714
+msgid ""
+"Select \"From your theme\" If you want to use the mini cart template from "
+"your theme"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:721
+msgid "From your theme"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:725
+msgid "Side cart style"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:726
+msgid ""
+"Choose the style for side cart (this option only work with Mini cart "
+"template is Default)"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:733
+msgid "Mordern"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:772
+#: woo-exfood/admin/inc/metadata-functions.php:1578
+#: woo-exfood/inc/food-by-date.php:184
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:298
+msgid "Dine-In"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:775
+msgid "Advanced Time slots"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:851
+#: woo-exfood/admin/inc/metadata-functions.php:1267
+msgid "Advanced"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:861
+msgid "Date field"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:862
+msgid "Select Date field is Required or Optional or Disable"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:869
+#: woo-exfood/admin/inc/metadata-functions.php:945
+#: woo-exfood/admin/inc/metadata-functions.php:994
+#: woo-exfood/admin/inc/metadata-functions.php:1636
+msgid "Required"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:870
+#: woo-exfood/admin/inc/metadata-functions.php:946
+#: woo-exfood/admin/inc/metadata-functions.php:995
+#: woo-exfood/admin/inc/metadata-functions.php:1635
+msgid "Optional"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:871
+#: woo-exfood/admin/inc/metadata-functions.php:947
+#: woo-exfood/admin/inc/metadata-functions.php:993
+#: woo-exfood/admin/inc/metadata-functions.php:1021
+#: woo-exfood/admin/inc/metadata-functions.php:1104
+#: woo-exfood/admin/inc/metadata-functions.php:1637
+#: woo-exfood/admin/inc/metadata-functions.php:1739
+msgid "Disable"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:875
+msgid "Minimum time to order food before"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:876
+msgid ""
+"This feature allow user only can order food before X day or X minutes, Enter "
+"number for day or enter number + m for minutes, Example: 1 for 1 day or: 30m "
+"for 30 minutes"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:918
+msgid "Display Delivery date in"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:919
+msgid "Set style of Delivery date"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:928
+msgid "Calendar picker format"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:929
+msgid "Set format for calendart date picker, default: mm/dd/yyyy"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:933
+msgid "mm/dd/yyyy"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:934
+msgid "dd-mm-yyyy"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:938
+msgid "Time field"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:939
+msgid "Select time field is Required or Optional or Disable"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:951
+msgid "Disable Time slot option"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:952
+msgid "This feature allow you can disable special time slot instead delete it"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:964
+#: woo-exfood/admin/inc/metadata-functions.php:1418
+msgid "Time slots"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:978
+msgid "Set minimum amount required for each Order"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:986
+msgid "Location field"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:987
+msgid ""
+"Enable location field in Checkout to allow user can choose area they want to "
+"order"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1014
+msgid "Advanced Time slot By location"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1015
+msgid "Enable Advanced Time slot By location"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1022
+#: woo-exfood/admin/inc/metadata-functions.php:1105
+msgid "Enable"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1027
+#: woo-exfood/admin/inc/metadata-functions.php:1533
+#: woo-exfood/admin/inc/metadata-functions.php:1677
+msgid "Disable locations"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1028
+msgid "Disable special location from Delivery"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1047
+#: woo-exfood/admin/inc/metadata-functions.php:1553
+#: woo-exfood/admin/inc/metadata-functions.php:1697
+msgid "Disable Payments"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1048
+msgid "Disable special Payment when user select order method is Delivery"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1058
+msgid "Disable WooCommerce Food fields in products"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1061
+msgid ""
+"Select product (or by category below) to disable order method, date, time, "
+"location fields of WooCommerce Food when checkout if you want to sell normal "
+"products"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1068
+msgid "Disable WooCommerce Food fields in category"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1069
+msgid ""
+"Select category to disable order method, date, time, location fields of "
+"WooCommerce Food when checkout if you want to sell normal products"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1082
+msgid "Delivery Surcharge/Discount"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1083
+#: woo-exfood/admin/inc/metadata-functions.php:1518
+#: woo-exfood/admin/inc/metadata-functions.php:1662
+msgid ""
+"Enter number:10 or Percentage of total price: 10% (enter negative number for "
+"discount)"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1098
+msgid "Select yes to enable Opening and Closing time"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1106
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:22
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:79
+msgid "Closed"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1110
+msgid "Enable Opening and Closing time for each location"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1111
+msgid ""
+"Select yes to enable Opening and Closing time settings for each location"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1122
+msgid "Allow products"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1125
+msgid "Allow user can purchase products when your shop is closed."
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1227
+msgid "Closed from date to date"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1229
+msgid "This setting will higher priority than Open and closing by day of week"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1232
+msgid "Closed {#}"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1241
+msgid "From"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1242
+msgid "Select start Closed date"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1248
+msgid "To"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1249
+msgid "Select end Closed date"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1278
+msgid "Advanced time slots"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1287
+msgid ""
+"Set time slots for each day of week (leave blank to use General setting)"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1290
+msgid "Time Delivery {#}"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1300
+msgid "Select Shipping method for this time delivery"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1312
+#: woo-exfood/inc/food-by-date.php:108
+msgid "Time from"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1313
+msgid "Select Start Time to auto generate time slot"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1327
+#: woo-exfood/inc/food-by-date.php:124
+msgid "Time to"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1328
+#: woo-exfood/inc/food-by-date.php:125
+msgid "Select End Time to auto generate time slot"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1342
+#: woo-exfood/inc/food-by-date.php:148
+msgid "Max order"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1343
+msgid "Set Max order for each time slot"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1350
+msgid "Number of minutes"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1351
+msgid "Select Number of minutes for each time slot"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1361
+msgid ""
+"Select Locations for this time delivery, leave blank to apply for all "
+"locations"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1432
+msgid ""
+"When you enable Multi menus by date (menu by time slot), you need create "
+"each menu for each slot and this setting is not available"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1441
+msgid "Generate Time slots"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1462
+msgid "User need order Pickup Date food before"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1463
+msgid ""
+"Enter number, This feature allow user only can select Pickup Date food "
+"before X day or X minutes (enter number + m) from now"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1471
+msgid "Disable special Pickup Date"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1480
+msgid "Enable Special Pickup dates"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1481
+msgid ""
+"Add dates to allow user only can select these special Pickup Dates (only "
+"support display delivery date in Select box)"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1491
+msgid "Disable special Pickup Day"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1506
+#: woo-exfood/admin/inc/metadata-functions.php:1650
+msgid "Disable address fields"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1507
+msgid "Disable address fields when user select order method is Takeaway"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1517
+msgid "Takeaway Surcharge/Discount"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1526
+msgid ""
+"Set Minimum Order Amount required for Takeaway, leave blank to use default "
+"setting from General tab"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1534
+msgid "Disable special location from Takeaway"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1554
+msgid "Disable special Payment when user select order method is Takeaway"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1586
+msgid "User need order table before"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1587
+msgid ""
+"Enter number, This feature allow user only can select date before X day or X "
+"minutes (enter number + m) from now"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1595
+msgid "Disable special Date"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1604
+msgid "Enable Special dates"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1605
+msgid ""
+"Add dates to allow user only can select these special Dates (only support "
+"display date in Select box)"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1615
+msgid "Disable special Day"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1630
+msgid "Number of persons"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1631
+msgid "Select yes to enable number of persons field"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1642
+msgid "Maxinum number of person user can select"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1643
+msgid "Enter number, defaul is 6"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1651
+msgid "Disable address fields when user select order method is Dine-in"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1661
+msgid "Dine-in Surcharge/Discount"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1670
+msgid ""
+"Set Minimum Order Amount required for Dine-in, leave blank to use default "
+"setting from General tab"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1678
+msgid "Disable special location from Dine-in"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1698
+msgid "Disable special Payment when user select order method is Dine-In"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1726
+msgid "Shipping"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1734
+msgid "Select disable to use default shipping method feature of WooCommerce"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1740
+msgid "Delivery and Takeaway"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1746
+msgid "Enable Dine-in option"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1747
+msgid "Select yes to enable Dine-in option"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1758
+msgid "Show close button"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1759
+msgid ""
+"Show close button on popup select shipping method (only work if you do not "
+"set different food for each location)"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1770
+msgid "Limit shipping by"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1771
+msgid ""
+"Select shipping by Radius with Google Map API or by Postcodes feature of "
+"WooCommerce"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1775
+msgid "Radius with Google Map API"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1776
+msgid "Postcodes feature of WooCommerce"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1783
+msgid "Enter list of your Postcodes here, separated by a comma"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1805
+msgid "Google API"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1806
+msgid ""
+"The API key is required to calculate Distance, please follow this guide to "
+"create API: https://developers.google.com/maps/documentation/javascript/get-"
+"api-key#get-an-api-key"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1812
+msgid "Distance Matrix API"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1813
+msgid ""
+"If you want to restrict Google API by HTTP referrers (web sites) you will "
+"need to create seperate API for Distance Matrix API, Because you only can "
+"restrict Distance Matrix API by IP addresses (web servers, cron jobs, etc.)"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1820
+msgid "Enter number of kilometer to restrict delivery"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1827
+msgid "Distance calculation using"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1828
+msgid "Select transportation mode for the calculation of distances"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1832
+msgid "Driving "
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1833
+msgid "Walking "
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1834
+msgid "Bicycling "
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1840
+msgid "Limit auto address by country"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1841
+msgid ""
+"Enter country code to limit auto address complete by country, you can find "
+"your country code here: https://en.wikipedia.org/wiki/"
+"List_of_ISO_3166_country_codes, Example:US"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1847
+msgid "Disable auto address complete on checkout page"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1848
+msgid "Select Yes to disable auto address complete on checkout page"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1852
+#: woo-exfood/admin/inc/metadata-functions.php:1863
+msgid "No "
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1853
+#: woo-exfood/admin/inc/metadata-functions.php:1864
+msgid "Yes "
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1858
+msgid "Shipping fee by time slot"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1859
+msgid "Enable Shipping fee by time slot instead of km"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1877
+msgid "Enable shipping fee by km for each location"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1878
+msgid ""
+"Select yes then go to edit location and set shipping fee by km for each "
+"location"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1929
+msgid "Postcodes settings"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1951
+msgid ""
+"Set shipping fee by postcode, leave blank to use default shipping fee from "
+"WooCommerce setting"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1953
+msgid "Shipping fee by postcode {#}"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:1963
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:333
+msgid "Postcode"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2009
+msgid "Custom Code"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2017
+msgid "Custom Css"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2018
+msgid "Paste your custom Css code"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2031
+msgid "Custom Js"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2032
+msgid "Paste your custom Js code"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2055
+msgid "Js + Css file"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2063
+msgid "Turn off Google Font"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2064
+msgid "Turn off loading Google Font"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2084
+msgid "Plugin License"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2092
+msgid "Envato Username"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2093
+msgid "Enter Envato username which you have purchased this plugin (not email)"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2098
+msgid "Purchase Code"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2099
+#, php-format
+msgid "Enter your %s purchase code %s of this plugin"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2117
+msgid "Tools"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2125
+msgid "Export settings"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2126
+msgid ""
+"Copy this settings and use it to migrate plugin to another WordPress install"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2132
+msgid "Import settings"
+msgstr ""
+
+#: woo-exfood/admin/inc/metadata-functions.php:2133
+msgid "Paste your copy to import settings"
+msgstr ""
+
+#: woo-exfood/admin/inc/open-close-field.php:12
+msgid "Opening time"
+msgstr ""
+
+#: woo-exfood/admin/inc/open-close-field.php:23
+msgid "Closing time"
+msgstr ""
+
+#: woo-exfood/admin/inc/open-close-field.php:94
+msgid "Start time"
+msgstr ""
+
+#: woo-exfood/admin/inc/open-close-field.php:105
+msgid "End time"
+msgstr ""
+
+#: woo-exfood/admin/inc/open-close-field.php:116
+msgid "Name of time slot"
+msgstr ""
+
+#: woo-exfood/admin/inc/open-close-field.php:126
+msgid "Max number of order"
+msgstr ""
+
+#: woo-exfood/admin/inc/open-close-field.php:149
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:410
+msgid "Disable ?"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2.php:199
+msgid "Metabox configuration is required to have an ID parameter."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Ajax.php:75
+msgid "Please Try Again"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Ajax.php:181
+msgid "Remove Embed"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Ajax.php:189
+#: woo-exfood/admin/inc/cmb2/includes/helper-functions.php:107
+#, php-format
+msgid "No oEmbed Results Found for %1$s. View more info at %2$s."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Base.php:422
+#, php-format
+msgid ""
+"The \"%1$s\" field parameter has been deprecated in favor of the \"%2$s\" "
+"parameter."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Base.php:426
+#, php-format
+msgid ""
+"Using the \"%1$s\" field parameter as a callback has been deprecated in "
+"favor of the \"%2$s\" parameter."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Base.php:456
+#, php-format
+msgid ""
+"%1$s was called with a parameter that is <strong>deprecated</strong> since "
+"version %2$s! %3$s"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Base.php:458
+#, php-format
+msgid ""
+"%1$s was called with a parameter that is <strong>deprecated</strong> since "
+"version %2$s with no alternative available."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Base.php:491
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Hookup_Base.php:102
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Options.php:247
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Options_Hookup.php:357
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_Base.php:173
+#, php-format
+msgid "Invalid %1$s property: %2$s"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Base.php:509
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_Base.php:157
+#, php-format
+msgid "Invalid %1$s method: %2$s"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Field.php:1438
+msgid "Add Group"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Field.php:1439
+msgid "Remove Group"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Field.php:1589
+msgid "Sorry, this field does not have a cmb_id specified."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Field_Display.php:453
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:237
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_File_Base.php:79
+msgid "File:"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Hookup.php:189
+msgid ""
+"Term Metadata is a WordPress 4.4+ feature. Please upgrade your WordPress "
+"install."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Hookup.php:193
+msgid "Term metaboxes configuration requires a \"taxonomies\" parameter."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Hookup.php:551
+#, php-format
+msgid "Toggle panel: %s"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Hookup_Base.php:44
+#, php-format
+msgid "%1$s should be implemented by the extended class."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:172
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:217
+msgid "Clear"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:174
+msgid "Select Color"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:175
+msgid "Current Color"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:208
+msgid "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:209
+msgid "Su, Mo, Tu, We, Th, Fr, Sa"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:210
+msgid "Sun, Mon, Tue, Wed, Thu, Fri, Sat"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:211
+msgid ""
+"January, February, March, April, May, June, July, August, September, "
+"October, November, December"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:212
+msgid "Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:213
+#: woo-exfood/templates/content-shortcodes/content-modal.php:156
+msgid "Next"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:214
+msgid "Prev"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:215
+#: woo-exfood/inc/functions.php:1861
+msgid "Today"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:216
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:226
+msgid "Done"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:220
+msgid "Choose Time"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:222
+msgid "Hour"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:223
+msgid "Minute"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:224
+msgid "Second"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:225
+msgid "Now"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:233
+msgid "Use this file"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:234
+msgid "Use these files"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:235
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_File_Base.php:64
+msgid "Remove Image"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:238
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_File_Base.php:82
+msgid "Download"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_JS.php:239
+msgid "Select / Deselect All"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Options_Hookup.php:139
+msgid "Nothing to update."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Options_Hookup.php:143
+msgid "Settings updated."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Types.php:226
+msgid "Custom CMB2 field type classes must extend CMB2_Type_Base."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Types.php:344
+msgid "Add Row"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/CMB2_Types.php:408
+msgid "Remove Row"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/helper-functions.php:307
+msgid "Save"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller.php:257
+msgid "This box does not have read permissions."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller.php:277
+msgid "This box does not have write permissions."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller.php:300
+msgid ""
+"No box found by that id. A box needs to be registered with the \"show_in_rest"
+"\" parameter configured."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller.php:378
+msgid "A human-readable description of the object."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller.php:385
+msgid "The id for the object."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller.php:392
+msgid "The title for the object."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Boxes.php:51
+msgid "Includes the registered fields for the box in the response."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Boxes.php:72
+msgid ""
+"Includes the fully rendered attributes, 'form_open', 'form_close', as well "
+"as the enqueued 'js_dependencies' script handles, and 'css_dependencies' "
+"stylesheet handles."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Boxes.php:122
+msgid "No boxes found."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Fields.php:27
+msgid ""
+"Includes the box object which the fields are registered to in the response."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Fields.php:30
+msgid ""
+"When the '_rendered' argument is passed, the renderable field attributes "
+"will be returned fully rendered. By default, the names of the callback "
+"handers for the renderable attributes will be returned."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Fields.php:33
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Fields.php:36
+msgid ""
+"To view or modify the field's value, the 'object_id' and 'object_type' "
+"arguments are required."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Fields.php:236
+msgid ""
+"CMB2 Field value cannot be updated without the value parameter specified."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Fields.php:297
+msgid ""
+"CMB2 Field value cannot be modified without the object_id and object_type "
+"parameters specified."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Fields.php:312
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Fields.php:341
+msgid "No field found by that id."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/rest-api/CMB2_REST_Controller_Fields.php:415
+#, php-format
+msgid "Value Error for %s"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:25
+#, php-format
+msgid "Method '%s' must be overridden."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:35
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:47
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:59
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:71
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:83
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:95
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:107
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:119
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:131
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:143
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:155
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:168
+#, php-format
+msgid "Method '%s' not implemented. Must be overridden in subclass."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:273
+msgid "Current page of the collection."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:281
+msgid "Maximum number of items to be returned in result set."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:290
+msgid "Limit results to those matching a string."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/shim/WP_REST_Controller.php:308
+msgid ""
+"Scope under which the request is made; determines fields present in response."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_Counter_Base.php:50
+msgid "Words left"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_Counter_Base.php:51
+msgid "Words"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_Counter_Base.php:56
+msgid "Characters left"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_Counter_Base.php:57
+msgid "Characters"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_Counter_Base.php:62
+msgid "Your text may be truncated."
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_File.php:76
+msgid "Add or Upload File"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_File_List.php:41
+msgid "Add or Upload Files"
+msgstr ""
+
+#: woo-exfood/admin/inc/cmb2/includes/types/CMB2_Type_Taxonomy_Base.php:115
+msgid "No terms"
+msgstr ""
+
+#: woo-exfood/admin/inc/Post-Search-field/lib/init.php:47
+msgid "An error has occurred. Please reload the page and try again."
+msgstr ""
+
+#: woo-exfood/admin/inc/Post-Search-field/lib/init.php:48
+msgid "Find Posts or Pages"
+msgstr ""
+
+#: woo-exfood/inc/coupon-restrict.php:11
+msgid "Order methods"
+msgstr ""
+
+#: woo-exfood/inc/coupon-restrict.php:22
+msgid ""
+"Select order methods to apply for this coupon, leave blank to apply for all "
+"methods"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:10 woo-exfood/inc/food-by-date.php:16
+#: woo-exfood/inc/food-by-date.php:22
+msgid "Menu by date"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:15
+msgid "New Menu"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:17
+msgid "View Menu"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:18
+msgid "Search Menu"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:19
+msgid "No Menu found"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:20
+msgid "No Menu found in Trash"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:55
+msgid "Select date of this menu"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:65 woo-exfood/inc/food-by-date.php:156
+msgid "Add by special food"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:66 woo-exfood/inc/food-by-date.php:157
+msgid "Select food (or category below) and add it into food menu"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:77 woo-exfood/inc/food-by-date.php:176
+msgid "Or Add food by category"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:78 woo-exfood/inc/food-by-date.php:177
+msgid ""
+"Select category for this date ( If you add food by special food this option "
+"will be ignored )"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:96
+msgid ""
+"If you want to create multi menus by multi times (like AM/PM) for the date, "
+"please create each group for each of time, If you have same menu for the "
+"date, please ignore this setting"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:99
+msgid "Menu by time {#}"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:109
+msgid "Select Start Time of this menu"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:139
+msgid "Name of menu"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:140
+msgid "Enter name of menu like: Lunch or Breakfast or Dinner"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:149
+msgid "Set Max order for this menu slot"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:197
+msgid "Disable order method"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:198
+msgid "Select not available method for this menu"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:211
+msgid "Repeat on"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:262
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:329
+msgid "Copy from previous option"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:263
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:330
+msgid "Please save option before copy"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:263
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:330
+msgid "Copy this option"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:265
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:332
+msgid "Paste option"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:266
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:333
+msgid "Completed!"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:267
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:335
+msgid "Paste your option here"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:283
+msgid ""
+"The products added to cart for this date will reset. Are you sure you want "
+"to change this date ?"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:284
+msgid "Date: "
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:302
+msgid "Please choose the date to view menu"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/functions.php:2386
+#: woo-exfood/inc/woo-hook.php:263
+msgid "January"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/functions.php:2386
+#: woo-exfood/inc/woo-hook.php:263
+msgid "February"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/functions.php:2386
+#: woo-exfood/inc/woo-hook.php:263
+msgid "March"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/functions.php:2386
+#: woo-exfood/inc/woo-hook.php:263
+msgid "April"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/food-by-date.php:405
+#: woo-exfood/inc/functions.php:2386 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:263 woo-exfood/inc/woo-hook.php:265
+msgid "May"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/functions.php:2386
+#: woo-exfood/inc/woo-hook.php:263
+msgid "June"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/functions.php:2386
+#: woo-exfood/inc/woo-hook.php:263
+msgid "July"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/functions.php:2386
+#: woo-exfood/inc/woo-hook.php:263
+msgid "August"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/functions.php:2386
+#: woo-exfood/inc/woo-hook.php:263
+msgid "September"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/functions.php:2386
+#: woo-exfood/inc/woo-hook.php:263
+msgid "October"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/functions.php:2386
+#: woo-exfood/inc/woo-hook.php:263
+msgid "November"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:403 woo-exfood/inc/food-by-date.php:405
+#: woo-exfood/inc/functions.php:2386 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:263 woo-exfood/inc/woo-hook.php:265
+msgid "December"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:405 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:265
+msgid "Jan"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:405 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:265
+msgid "Feb"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:405 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:265
+msgid "Mar"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:405 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:265
+msgid "Apr"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:405 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:265
+msgid "Jun"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:405 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:265
+msgid "Jul"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:405 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:265
+msgid "Aug"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:405 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:265
+msgid "Sep"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:405 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:265
+msgid "Oct"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:405 woo-exfood/inc/functions.php:2388
+#: woo-exfood/inc/woo-hook.php:265
+msgid "Nov"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:407 woo-exfood/inc/functions.php:2390
+#: woo-exfood/inc/woo-hook.php:267
+msgid "Su"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:407 woo-exfood/inc/functions.php:2390
+#: woo-exfood/inc/woo-hook.php:267
+msgid "Mo"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:407 woo-exfood/inc/functions.php:2390
+#: woo-exfood/inc/woo-hook.php:267
+msgid "Tu"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:407 woo-exfood/inc/functions.php:2390
+#: woo-exfood/inc/woo-hook.php:267
+msgid "We"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:407 woo-exfood/inc/functions.php:2390
+#: woo-exfood/inc/woo-hook.php:267
+msgid "Th"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:407 woo-exfood/inc/functions.php:2390
+#: woo-exfood/inc/woo-hook.php:267
+msgid "Fr"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:407 woo-exfood/inc/functions.php:2390
+#: woo-exfood/inc/woo-hook.php:267
+msgid "Sa"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:455 woo-exfood/inc/food-by-date.php:499
+msgid ""
+"Sorry the menu time you have selected has expired or not available, please "
+"try again with different date time"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:955
+msgid ""
+"All menus of this date has passed or not available, please choose another "
+"date"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:1014 woo-exfood/inc/food-by-date.php:1029
+#: woo-exfood/inc/food-by-date.php:1040
+#, php-format
+msgid "You cannot order \"%s\" on this date"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:1049
+msgid "No food available for this date"
+msgstr ""
+
+#: woo-exfood/inc/food-by-date.php:1077 woo-exfood/inc/woo-hook.php:678
+#, php-format
+msgid ""
+"Sorry, the %s you have selected has full order, please try again with "
+"different  %s or time"
+msgstr ""
+
+#: woo-exfood/inc/food-by-odmt.php:5 woo-exfood/inc/food-by-odmt.php:6
+#: woo-exfood/inc/food-by-odmt.php:7 woo-exfood/inc/food-by-odmt.php:14
+msgid "Order Method"
+msgstr ""
+
+#: woo-exfood/inc/food-by-odmt.php:8
+msgid "All Order Method"
+msgstr ""
+
+#: woo-exfood/inc/food-by-odmt.php:9
+msgid "Parent Order Method"
+msgstr ""
+
+#: woo-exfood/inc/food-by-odmt.php:10
+msgid "Parent Order Method:"
+msgstr ""
+
+#: woo-exfood/inc/food-by-odmt.php:11
+msgid "Edit Order Method"
+msgstr ""
+
+#: woo-exfood/inc/food-by-odmt.php:12
+msgid "Update Order Method"
+msgstr ""
+
+#: woo-exfood/inc/food-by-odmt.php:13
+msgid "Add New Order Method"
+msgstr ""
+
+#: woo-exfood/inc/food-by-odmt.php:74
+#, php-format
+msgid ""
+"The food \"%s\" has been removed because it does not exist in this order "
+"method, please refresh page and try again"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:752
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:183
+#: woo-exfood/inc/shortcodes/woo-food-list.php:191
+msgid "No matching records found"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:837 woo-exfood/inc/functions.php:889
+msgid "All"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:1385
+msgid ""
+"The products added to cart for this location will reset. Are you sure you "
+"want to change the location ?"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:1500
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:307
+msgid "Please choose area you want to order"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:1614
+msgid "Select store"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:1853 woo-exfood/inc/functions.php:1864
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:63
+msgid "Ordering food is now closed"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:1857
+#, php-format
+msgid "Ordering food is now closed, please come back after %1$s %2$s"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:1862
+#, php-format
+msgid "Ordering food is now closed, please come back from %1$s to %2$s %3$s"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:1937
+msgid "Type Keywords"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:2102
+msgid "Pickup time"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:2331 woo-exfood/inc/functions.php:2350
+#: woo-exfood/inc/shipping.php:913 woo-exfood/inc/woo-hook.php:201
+msgid "No date available for selection"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:2411
+msgid "Please choose a date"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:2462
+msgid "Select a time slot"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:2464
+msgid "Please choose a time slot"
+msgstr ""
+
+#: woo-exfood/inc/functions.php:2510 woo-exfood/inc/woo-hook.php:413
+#: woo-exfood/inc/woo-hook.php:1343 woo-exfood/inc/woo-hook.php:1403
+#: woo-exfood/inc/woo-hook.php:1406
+msgid "No time slot available for selection"
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:22
+msgid "Min quantity"
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:24
+msgid "Set Min quantity for this product"
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:34
+msgid "Max quantity"
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:36
+msgid "Set Max quantity for this product"
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:54
+msgid "Minimum quantity"
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:58
+msgid "Set Min quantity for this variation"
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:70
+msgid "Maximum quantity"
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:74
+msgid "Set Max quantity for this variation"
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:166
+#, php-format
+msgid ""
+"You only can add a maximum of %1$s %2$s's to %3$s. You already have %4$s."
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:169
+#: woo-exfood/inc/minmax-quantity.php:205
+msgid "your cart"
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:173
+#: woo-exfood/inc/minmax-quantity.php:209
+#, php-format
+msgid "Please select a value no more than %s."
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:179
+#: woo-exfood/inc/minmax-quantity.php:215
+#, php-format
+msgid "Please select a value no less than %s."
+msgstr ""
+
+#: woo-exfood/inc/minmax-quantity.php:202
+#, php-format
+msgid "You only can add a maximum of %1$s %2$s's to %3$s"
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:13 woo-exfood/inc/order-whatsapp.php:53
+msgid "Order On whatsapp"
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:21 woo-exfood/inc/order-whatsapp.php:72
+msgid "Whatsapp number"
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:22
+msgid "Enter Whatsapp number in International format, example: +12124567890"
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:30
+msgid "Message title"
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:31
+msgid "Enter Message title"
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:37
+msgid "Whatsapp number by location"
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:38
+msgid "Enable whatsapp number setting by location"
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:74
+msgid ""
+"Enter Whatsapp number in International format to receive order for this "
+"location, example: +12124567890"
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:117
+msgid "Price: "
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:118
+msgid "Qty: "
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:119 woo-exfood/inc/order-whatsapp.php:168
+msgid "Total: "
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:124
+msgid "Hello! I want to order following product: "
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:127
+msgid "Hello! I want to order following products: "
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:135
+msgid "Subtotal: "
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:161
+#, php-format
+msgid "(includes %1$s estimated for %2$s)"
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:163
+#, php-format
+msgid "(includes %s)"
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:188 woo-exfood/inc/shipping.php:538
+msgid "Delivery to: "
+msgstr ""
+
+#: woo-exfood/inc/order-whatsapp.php:193
+msgid "Order on Whatsapp"
+msgstr ""
+
+#: woo-exfood/inc/shipping.php:135 woo-exfood/inc/shipping.php:209
+#: woo-exfood/inc/woo-hook.php:1683
+msgid ""
+"Your address are out of delivery zone, please change to carryout channel"
+msgstr ""
+
+#: woo-exfood/inc/shipping.php:139
+msgid "Please add your postcode"
+msgstr ""
+
+#: woo-exfood/inc/shipping.php:203
+msgid ""
+"Could not calculate distance to your address, please re-check your address"
+msgstr ""
+
+#: woo-exfood/inc/shipping.php:520
+msgid "Dine-in at: "
+msgstr ""
+
+#: woo-exfood/inc/shipping.php:522
+msgid "Carryout at: "
+msgstr ""
+
+#: woo-exfood/inc/shipping.php:525 woo-exfood/inc/shipping.php:540
+msgid " Change it ?"
+msgstr ""
+
+#: woo-exfood/inc/shipping.php:841
+#, php-format
+msgid "Order %s amount more to get free delivery"
+msgstr ""
+
+#: woo-exfood/inc/shipping.php:1413
+#, php-format
+msgid ""
+"Sorry the location you have selected is not available for %s please try with "
+"other order methods"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:13 woo-exfood/inc/tip.php:89
+msgid "Order Tip"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:21
+msgid "Enable Order Tip"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:22
+msgid "Enable Tip feature on checkout page"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:33
+msgid "Order Tip position"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:34
+msgid "Choose position of order tip"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:39
+msgid "Before checkout form"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:40
+msgid "After customer details"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:41
+msgid "After order review"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:47
+msgid "Enter tip title, default: Tips"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:53
+msgid "Button label"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:54
+msgid "Enter label of Button, default: Add"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:60
+msgid "Remove Button label"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:61
+msgid "Enter label of Button, default: Remove"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:67
+msgid "Special tip values"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:68
+msgid "Enter number, separated by a comma"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:74
+msgid "Type of Special tip values"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:75
+msgid "Select Type of Special tip values"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:80
+msgid "Fixed amount"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:81
+msgid "Percentage"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:109 woo-exfood/inc/tip.php:162
+msgid "Tips"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:131
+msgid "Add"
+msgstr ""
+
+#: woo-exfood/inc/tip.php:133
+msgid "Please enter a valid number"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:26
+msgid "Locations "
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:28
+msgid "(Please choose area you want to order)"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:461 woo-exfood/inc/woo-hook.php:516
+msgid "Please select location you want to order"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:471 woo-exfood/inc/woo-hook.php:503
+#, php-format
+msgid "Please select %s"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:486 woo-exfood/inc/woo-hook.php:493
+#: woo-exfood/inc/woo-hook.php:581
+msgid "Error, please refresh page and try again"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:600
+msgid ""
+"Your time you have selected has closed, please try with different date or "
+"time"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:617
+msgid "Your time you have selected has closed, please try with different date"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:979 woo-exfood/inc/woo-hook.php:1045
+msgid "View map"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1077
+#, php-format
+msgid "The food \"%s\" ordering is now closed"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1139 woo-exfood/inc/woo-hook.php:1149
+#: woo-exfood/inc/woo-hook.php:1223
+#, php-format
+msgid ""
+"Your current order total is %s - you must have an order with a minimum of %s "
+"to place your order"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1174
+#, php-format
+msgid "The food \"%s\"  ordering is now closed"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1602
+msgid "Something went wrong, please try again"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1703
+#, php-format
+msgid ""
+"The food \"%s\" has been removed because it does not exist in this location, "
+"please refresh page and try again"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1743
+msgid "Dine-in Surcharge"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1745 woo-exfood/inc/woo-hook.php:1748
+msgid "Dine-in Discount"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1755
+msgid "Takeaway Surcharge"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1757 woo-exfood/inc/woo-hook.php:1760
+msgid "Takeaway Discount"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1766
+msgid "Delivery Surcharge"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1768 woo-exfood/inc/woo-hook.php:1771
+msgid "Delivery Discount"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1782
+msgid "Details"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1783
+#: woo-exfood/templates/content-shortcodes/content-review.php:100
+msgid "Reviews"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1801
+msgid "Your review is awaiting approval"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1807
+msgid "Thanks for your rating!"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1810
+msgid "Oops something went wrong!"
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1832
+msgid "You may be interested in..."
+msgstr ""
+
+#: woo-exfood/inc/woo-hook.php:1871
+msgid "You may also like..."
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:13
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:19
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:25
+msgid "Global Options"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:14
+msgid "Option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:15
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:16
+msgid "Add New Option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:17
+msgid "Edit Option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:18
+msgid "New Option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:20
+msgid "View Option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:21
+msgid "Search Option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:22
+msgid "No Option found"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:23
+msgid "No Option found in Trash"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:57
+msgid "Settings"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/global-options.php:62
+msgid "Test"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:67
+msgid "Exclude Global Option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:68
+msgid "Exclude all Global Options apply this product"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:75
+msgid "Include global options"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:78
+msgid "Select Option(s) to apply for this product"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:86
+msgid "Global Option position"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:87
+msgid "Select postion of global option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:93
+msgid "After option of product"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:94
+msgid "Before option of product"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:100
+msgid "Add additional product option to allow user can order with this product"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:132
+msgid "Textbox"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:133
+msgid "Textarea"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:134
+msgid "Quantity"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:151
+msgid "Minimun selection"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:153
+msgid "Enter number minimum at least option required"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:159
+msgid "Maximum selection"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:161
+msgid "Enter number Maximum option can select"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:167
+msgid "Option image"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:168
+msgid "Select yes to replace default choice element with image upload"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:180
+msgid "Show quantity"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:181
+msgid "Select yes to Show quantity for each option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:195
+msgid "Set name and price for each option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:201
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:423
+msgid "Type of price"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:209
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:349
+msgid "Quantity Based"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:210
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:350
+msgid "Fixed Amount"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:214
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:413
+#: woo-exfood/inc/shortcodes/woo-food-table.php:210
+msgid "Price"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:223
+msgid "Display type"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:225
+msgid ""
+"Select Display type of this option, you can select default display type in "
+"settings page"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:231
+msgid "Normal"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:238
+msgid "Enable Conditional Logic"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:239
+msgid "Enable Conditional Logic for this option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:248
+msgid "Conditional Logic"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:256
+msgid "Show this option if"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:257
+msgid "Hide this option if"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:270
+msgid "Id of option"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:292
+msgid "Select product to apply this options"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:339
+msgid "Conditional logic"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:375
+#: woo-exfood/inc/shortcodes/woo-food-table.php:201
+msgid "Image"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:395
+msgid "Option name"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:434
+msgid "Min qty"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:444
+msgid "Max qty"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:502
+msgid "Or"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:518
+msgid "--"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:520
+msgid "Variation"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:556
+msgid "is"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/admin/inc/metadata.php:557
+msgid "is not"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/inc/woo-hook.php:282
+msgid "Select"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/inc/woo-hook.php:350
+msgid "This option is required"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/inc/woo-hook.php:353
+#, php-format
+msgid "Please choose at least %s options."
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/inc/woo-hook.php:356
+#, php-format
+msgid "You only can select max %s options."
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/inc/woo-hook.php:401
+msgid "Show extra options"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/inc/woo-hook.php:545
+msgid "Please re-check all required fields and try again"
+msgstr ""
+
+#: woo-exfood/inc/product-options-addon/inc/woo-hook.php:717
+#: woo-exfood/inc/product-options-addon/inc/woo-hook.php:725
+msgid "Edit Options"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:163
+msgid "Food Carousel"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:168
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:221
+#: woo-exfood/inc/shortcodes/woo-food-list.php:228
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:176
+#: woo-exfood/inc/shortcodes/woo-food-mini-cart.php:30
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:123
+#: woo-exfood/inc/shortcodes/woo-food-opcls-time.php:58
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:128
+#: woo-exfood/inc/shortcodes/woo-food-table.php:283
+msgid "Woocommerce Food"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:182
+msgid "Select style of carousel"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:190
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:258
+#: woo-exfood/inc/shortcodes/woo-food-list.php:263
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:247
+#: woo-exfood/inc/shortcodes/woo-food-table.php:303
+msgid "Enter number of foods to show"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:195
+msgid "Number item visible"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:198
+msgid "Number of slides to show at a time"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:203
+msgid "Number slides to scroll"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:206
+msgid "Number of slides to scroll at a time"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:214
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:274
+#: woo-exfood/inc/shortcodes/woo-food-list.php:279
+#: woo-exfood/inc/shortcodes/woo-food-table.php:319
+msgid "Specify food IDs to retrieve"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:251
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:312
+#: woo-exfood/inc/shortcodes/woo-food-list.php:316
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:331
+#: woo-exfood/inc/shortcodes/woo-food-table.php:356
+msgid "Random"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:279
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:340
+#: woo-exfood/inc/shortcodes/woo-food-list.php:344
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:359
+#: woo-exfood/inc/shortcodes/woo-food-table.php:384
+msgid "Number of Excerpt ( short description)"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:282
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:343
+#: woo-exfood/inc/shortcodes/woo-food-list.php:347
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:362
+#: woo-exfood/inc/shortcodes/woo-food-table.php:387
+msgid "Enter number of Excerpt, enter:0 to disable excerpt"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:337
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:427
+#: woo-exfood/inc/shortcodes/woo-food-list.php:443
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:415
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:142
+#: woo-exfood/inc/shortcodes/woo-food-table.php:483
+msgid "Enable cart"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-carousel.php:344
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:434
+#: woo-exfood/inc/shortcodes/woo-food-list.php:450
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:422
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:149
+#: woo-exfood/inc/shortcodes/woo-food-table.php:490
+msgid "Enable side cart icon"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:216
+msgid "Food Grid"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:235
+#: woo-exfood/inc/shortcodes/woo-food-list.php:241
+msgid "Select style of grid"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:250
+#: woo-exfood/inc/shortcodes/woo-food-list.php:255
+msgid "Select number column of grid"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:263
+#: woo-exfood/inc/shortcodes/woo-food-list.php:268
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:252
+#: woo-exfood/inc/shortcodes/woo-food-table.php:308
+msgid "Food per page"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:266
+#: woo-exfood/inc/shortcodes/woo-food-table.php:311
+msgid "Number food per page"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:367
+#: woo-exfood/inc/shortcodes/woo-food-list.php:371
+#: woo-exfood/inc/shortcodes/woo-food-table.php:423
+msgid "Select show or hide Menu filter"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:406
+#: woo-exfood/inc/shortcodes/woo-food-list.php:410
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:405
+#: woo-exfood/inc/shortcodes/woo-food-table.php:462
+msgid "Order Menu with custom order"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:440
+#: woo-exfood/inc/shortcodes/woo-food-list.php:456
+#: woo-exfood/inc/shortcodes/woo-food-table.php:496
+msgid "Enable Live search"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-grid.php:446
+#: woo-exfood/inc/shortcodes/woo-food-list.php:462
+#: woo-exfood/inc/shortcodes/woo-food-table.php:502
+msgid "Enable ajax live search"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-list.php:223
+msgid "Food List"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-list.php:271
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:255
+msgid "Enter Number food per page"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:139
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:572
+msgid "Scroll down to see more!"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:139
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:140
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:572
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:573
+msgid "More..."
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:171
+msgid "Food Menu Group"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:204
+msgid ""
+"Select style of layout ( Grid supports style 1,2,3,4 List supports style "
+"1,2,3 and Table supports style 1,2)"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:223
+msgid "Select number column of grid or list style"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:233
+#: woo-exfood/inc/shortcodes/woo-food-table.php:292
+msgid "Style 1"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:234
+#: woo-exfood/inc/shortcodes/woo-food-table.php:293
+msgid "Style 2"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:235
+msgid "Style 3"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:236
+msgid "Style 4"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-menu-group.php:237
+msgid "Style 5"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-mini-cart.php:25
+msgid "Food Cart"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:50
+msgid "Opening hours"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:79
+msgid "From: "
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:79
+msgid "To: "
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:103
+msgid "Tel: "
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:118
+msgid "Opening and Closing table"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:131
+msgid "Show Opening and Closing of special location"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:136
+msgid "Background Image"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:139
+msgid "Select Background image"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:144
+msgid "Phone number"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:147
+msgid "Enter the Phone number"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:153
+msgid "Hide time"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-table.php:159
+msgid "Hide time of Closed from date to date"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-time.php:53
+msgid "Opening and Closing info"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-time.php:63
+msgid "Image url"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-opcls-time.php:66
+msgid "Set url of image"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:123
+msgid "Order button"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:136
+msgid "Enter specify food ID to display order button"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:155
+msgid "Show price"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-orderbt.php:161
+msgid "Show price on button"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-table.php:204
+msgid "Detail"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-table.php:207
+msgid "Description"
+msgstr ""
+
+#: woo-exfood/inc/shortcodes/woo-food-table.php:278
+msgid "Food Table"
+msgstr ""
+
+#: woo-exfood/inc/widgets/woo-food.php:6
+msgid "Display your food from shortcode builder via widget"
+msgstr ""
+
+#: woo-exfood/inc/widgets/woo-food.php:8
+msgid "WooCommerce Food"
+msgstr ""
+
+#: woo-exfood/inc/widgets/woo-food.php:31
+msgid "Title:"
+msgstr ""
+
+#: woo-exfood/inc/widgets/woo-food.php:35
+msgid "Select Shortcode"
+msgstr ""
+
+#: woo-exfood/inc/widgets/woo-food.php:38
+msgid "Choose a shortcode"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-grid-3.php:30
+#: woo-exfood/templates/content-shortcodes/content-table-1.php:80
+#: woo-exfood/templates/content-shortcodes/content-table-2.php:59
+msgid "Sold Out"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-grid-4.php:23
+#: woo-exfood/templates/content-shortcodes/content-list-1.php:45
+#: woo-exfood/templates/content-shortcodes/content-list-2.php:41
+#: woo-exfood/templates/content-shortcodes/content-list-3.php:31
+msgid " - Sold Out"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-live-total.php:24
+msgid "Total:"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-mobile-nav-bar.php:20
+msgid "Cart"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-mobile-nav-bar.php:28
+msgid "Checkout"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-mobile-nav-bar.php:34
+msgid "My orders"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-modal.php:156
+msgid "Previous"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:196
+msgid "Geolocation is not supported by this browser."
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:305
+msgid "Ordering area"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:331
+msgid "Please type your address "
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:331
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:338
+msgid "Please add your Postcode"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:333
+msgid "Enter a location "
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:336
+msgid "Or use my current location"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:338
+msgid "Please add your address"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-order-method.php:343
+msgid "Start my order"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-review.php:23
+msgid "Add a review"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-review.php:23
+#, php-format
+msgid "Be the first to review &ldquo;%s&rdquo;"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-review.php:25
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-review.php:29
+msgid "Submit"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-review.php:43
+msgid "Email"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-review.php:68
+#, php-format
+msgid "You must be %1$slogged in%2$s to post a review."
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-review.php:72
+msgid "Your rating"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-review.php:82
+msgid "Your review"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-review.php:89
+msgid ""
+"Only logged in customers who have purchased this product may leave a review."
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-review.php:127
+msgid "There are no reviews yet."
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/content-table-1.php:29
+msgid "Category:"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/mini-cart.php:53
+#, php-format
+msgid "Remove %s from cart"
+msgstr ""
+
+#: woo-exfood/templates/content-shortcodes/mini-cart.php:101
+msgid "No products in the cart."
+msgstr ""

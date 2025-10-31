@@ -1,0 +1,74 @@
+.elementor-66 .elementor-element.elementor-element-0104391{--display:flex;}.elementor-66 .elementor-element.elementor-element-0cab82b{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;}.elementor-66 .elementor-element.elementor-element-0cab82b.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-66 .elementor-element.elementor-element-44cdc7e{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-66 .elementor-element.elementor-element-44cdc7e.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-widget-image .widget-image-caption{color:var( --e-global-color-text );font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );}.elementor-66 .elementor-element.elementor-element-9a77200{width:var( --container-widget-width, 122.566% );max-width:122.566%;--container-widget-width:122.566%;--container-widget-flex-grow:0;}.elementor-66 .elementor-element.elementor-element-9a77200.elementor-element{--flex-grow:0;--flex-shrink:0;}.elementor-66 .elementor-element.elementor-element-6644ee5{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-66 .elementor-element.elementor-element-6644ee5.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-widget-text-editor{font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );color:var( --e-global-color-text );}.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap{background-color:var( --e-global-color-primary );}.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap, .elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap{color:var( --e-global-color-primary );border-color:var( --e-global-color-primary );}.elementor-66 .elementor-element.elementor-element-5090b49{width:var( --container-widget-width, 110.139% );max-width:110.139%;--container-widget-width:110.139%;--container-widget-flex-grow:0;}.elementor-66 .elementor-element.elementor-element-5090b49.elementor-element{--flex-grow:0;--flex-shrink:0;}.elementor-66 .elementor-element.elementor-element-73dad3e{--display:flex;}.elementor-66 .elementor-element.elementor-element-73dad3e.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-widget-button .elementor-button{background-color:var( --e-global-color-accent );font-family:var( --e-global-typography-accent-font-family ), Sans-serif;font-weight:var( --e-global-typography-accent-font-weight );}.elementor-66 .elementor-element.elementor-element-90c94a4 .elementor-button{background-color:#DE0000;}@media(min-width:768px){.elementor-66 .elementor-element.elementor-element-0cab82b{--width:76.806%;}.elementor-66 .elementor-element.elementor-element-44cdc7e{--width:32.224%;}.elementor-66 .elementor-element.elementor-element-6644ee5{--width:66.098%;}.elementor-66 .elementor-element.elementor-element-73dad3e{--width:64.204%;}}/* Start custom CSS for html, class: .elementor-element-8b42c75 *//*Hero*/
+
+
+
+.elementor.elementor-66{
+    max-width: 100% !important;
+}
+.e-con>.e-con-inner{
+    max-width: 100%!important;
+}
+.entry-content.wp-block-post-content{
+    padding: 0
+}
+
+.hero-image{
+  position:relative;
+  width:100%;
+  height:70vh;/*windows viewport height*/
+  overflow:hidden;/*scroll bar*/
+background:url("https://localhost/bytebytego/wp-content/uploads/2025/10/food-banner.jpg") no-repeat center;
+  background-size:cover;
+}
+/*Contains the properties for the text on hero*/
+.container{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);/*Vertically and horizontally centered*/
+  overflow:hidden;
+  text-align:center;
+  color: 		#fff;
+  font-weight:700;/*thick/thin*/
+  text-shadow:0 0 10px black;
+  animation : text 3s 1 ; 
+}
+
+.container h1{
+  font-size:72px;
+  letter-spacing:0.2em;
+  animation : text 3s 1 ;
+}
+
+
+@keyframes text{
+  0%{
+    color:black ; 
+    margin-bottom: -40px ; 
+  }
+  30%{
+    letter-spacing: 25px ; 
+    margin-bottom: -40px ; 
+  }
+  85%{
+    letter-spacing: 8px ; 
+    margin-bottom: -40px ; 
+  }
+  
+}
+
+
+.des{ 
+  margin:20px;
+  display:block;
+  font-size:26px;
+  text-shadow:0 0 10px black;
+}
+
+h3{
+  text-align:center; 
+    font-size:30px; 
+    letter-spacing:1px; 
+    font-family:"Times-new-roman"; 
+    color:#007bb5;  
+}/* End custom CSS */

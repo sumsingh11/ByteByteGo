@@ -1,0 +1,305 @@
+<!-- wp:pattern {"slug":"twentytwentyfour/footer"} /-->
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+
+	<script>
+window.onload = function () {
+	const apiKey = "66b782ac84e1b9433fed156077cfc103";
+	const apiUrl = "https://api.openweathermap.org/data/2.5/weather?units=metric&q=toronto&appid=" + apiKey;
+
+	const header = document.querySelector("header");
+
+	async function checkWeather() {
+		const response = await fetch(apiUrl);
+		const data = await response.json();
+		console.log(data);
+
+		document.querySelector(".city").innerHTML = data.name;
+		document.querySelector(".temp").innerHTML = Math.round(data.main.temp) + "°C";
+
+		const iconCode = data.weather[0].icon;
+		const iconUrl = 'https://openweathermap.org/img/wn/' + iconCode + '@2x.png';
+
+		const condition = data.weather[0].main;
+		if (condition === "Clouds") {
+			clouds();
+		} else if (condition === "Snow") {
+			snow();
+		} else if (["Smoke", "Haze", "Mist"].includes(condition)) {
+			smoke();
+		} else if (["Rain", "Drizzle"].includes(condition)) {
+			rain();
+		} else {
+			clearEffect();
+		}
+	}
+
+	checkWeather();
+
+	// Rain
+	function rain() {
+		clearEffect();
+		const raining = document.querySelector('#raining');
+		for (let i = 0; i < 100; i++) {
+			let hrElement = document.createElement("HR");
+			hrElement.style.left = Math.floor(Math.random() * window.innerWidth) + "px";
+			hrElement.style.animationDuration = 0.2 + Math.random() * 0.3 + "s";
+			hrElement.style.animationDelay = Math.random() * 5 + "s";
+			raining.appendChild(hrElement);
+		}
+		header.classList.add('dark-bg');
+	}
+
+	// Clouds
+	function clouds() {
+		clearEffect();
+		header.classList.add('bg-sky');
+		document.getElementById('cloud1').classList.add('d-block');
+		document.getElementById('cloud2').classList.add('d-block');
+	}
+
+	// Snow
+	function snow() {
+		clearEffect();
+		header.classList.add('snow');
+	}
+
+	// Smoke
+	function smoke() {
+		clearEffect();
+		header.classList.add('bg-gray');
+		document.querySelector('.smoke').classList.add('d-block');
+	}
+
+	function clearEffect() {
+		header.classList.remove('bg-sky', 'dark-bg', 'bg-gray', 'snow');
+		document.getElementById('cloud1').classList.remove('d-block');
+		document.getElementById('cloud2').classList.remove('d-block');
+		document.querySelector('.smoke').classList.remove('d-block');
+		document.getElementById('raining').innerHTML = "";
+	}
+}
+</script>
+
+	<style>
+		@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap");
+header{
+	    overflow-x: hidden;
+}
+header {
+  position: relative;
+  z-index: 1000;
+}
+#cloud1,
+#cloud2,
+.snow,
+.fogwrapper {
+  z-index: 1;
+  pointer-events: none;
+}
+.d-none{
+  display: none;
+}
+img {
+  max-width: 100%;
+}
+header{
+  background: #eeeeeeb8;
+  padding: 10px 30px;
+  box-shadow: 0 0 4px 0 #6f6f6f;
+}
+.logo-block h1{
+  line-height: 30px;
+}
+.logo{
+  width: 70px;
+}
+.logo-block{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.weather-card {
+	display: flex;	
+    padding: 8px;
+    border-radius: 10px;
+    color: #fff;
+    background: linear-gradient(120deg, #00febaba, #5b548a);
+    box-shadow: 0 2px 5px 0 #545454;
+    z-index: 999;
+}
+.weather-card .weather{
+	display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.weather .city, .weather .temp {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0;
+}
+.details .humidity,
+.wind {
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: -5px;
+}
+.col {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  margin-top: -20px;
+}
+
+/*Rain*/
+.dark-bg {
+  background: #000;
+  overflow: hidden;
+}
+
+@keyframes rain {
+  from {
+    transform: rotate(105deg) translateX(0);
+  }
+  to {
+    transform: rotate(105deg) translateX(calc(100vh + 20px));
+  }
+}
+
+#cloud1, #cloud2 {
+  position: absolute;
+  display: block;
+  animation: move 10s linear infinite;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.clouds {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.cloud {
+  position: absolute;
+  width: 200px;
+  animation: move 10s linear infinite;
+}
+
+/*Clouds*/
+.bg-sky{
+  background-image:linear-gradient( #b2d8ff , #8bb5e0);
+  overflow: hidden;
+}
+#cloud1{
+  transform:translateX(-400px);
+animation: move 7s linear infinite;
+  position: absolute;
+  display: none;
+}
+#cloud2{
+  transform:translateX(-520px);
+  animation: move 12s linear infinite;
+  position: absolute;
+  display: none;
+}
+.d-block{
+  display: block !important;
+}
+@keyframes move {
+  0%{transform:translateX(-140px);opacity:0;}
+  20%{opacity:0.5;}
+  90%{opacity:0.5;}
+  100%{transform:translateX(650px);opacity:0;}
+}
+
+/*Snow*/
+@keyframes snow {
+    0% { background-position: 0px 0px, 0px 0px, 0px 0px }
+    50% { background-color: #b4cfe0 }
+    100% {
+        background-position: 500px 1000px, 400px 400px, 300px 300px;
+        background-color: #6b92b9;
+    }
+}
+.snow {
+  background-color: #6b92b9;
+  background-image: url('https://i.imgur.com/BiSmXaq.png'), url('https://i.imgur.com/XHuy0NJ.png'), url('https://i.imgur.com/okpRxJU.png');
+  animation: snow 20s linear infinite;
+  position: absolute; height: 100vh; width: 100%
+}
+
+/*Smoke/Fog/Mist*/
+.smoke{
+  display: none;
+}
+.fogwrapper {
+  height: 100%;
+  position: absolute;
+  top: 0;
+  width: 100%;
+
+  filter: blur(3px) grayscale(0.2) saturate(1.2) sepia(0.2);
+}
+#foglayer_01, #foglayer_02, #foglayer_03 {
+  filter: brightness(1.7) contrast(1.2);
+  height: 100%;
+  position: absolute;
+  width: 200%;
+  filter: blur(4px);
+}
+#foglayer_01 .image01, #foglayer_01 .image02,
+#foglayer_02 .image01, #foglayer_02 .image02,
+#foglayer_03 .image01, #foglayer_03 .image02 {
+  float: left;
+  height: 100%;
+  width: 50%;
+}
+#foglayer_01 {
+  animation: foglayer_01_opacity 20s linear infinite, foglayer_moveme 30s linear infinite;
+}
+#foglayer_02, #foglayer_03 {
+  animation: foglayer_02_opacity 42s linear infinite, foglayer_moveme 26s linear infinite;
+}
+
+#foglayer_01 .image01, #foglayer_01 .image02 {
+  background: url("https://raw.githubusercontent.com/danielstuart14/CSS_FOG_ANIMATION/master/fog1.png"), url("https://raw.githubusercontent.com/danielstuart14/CSS_FOG_ANIMATION/master/fog1.png") center center/cover no-repeat transparent;
+}
+#foglayer_02 .image01, #foglayer_02 .image02,
+#foglayer_03 .image01, #foglayer_03 .image02{
+  background: url("https://raw.githubusercontent.com/danielstuart14/CSS_FOG_ANIMATION/master/fog2.png"), url("https://raw.githubusercontent.com/danielstuart14/CSS_FOG_ANIMATION/master/fog2.png") center center/cover no-repeat transparent;
+}
+@keyframes foglayer_01_opacity {
+  0% { opacity: .1; }
+  22% { opacity: .5; }
+  40% { opacity: .28; }
+  58% { opacity: .4; }
+  80% { opacity: .16; }
+  100% { opacity: .1; }
+}
+@keyframes foglayer_02_opacity {
+  0% { opacity: .5; }
+  25% { opacity: .2; }
+  50% { opacity: .1; }
+  80% { opacity: .3; }
+  100% { opacity: .5; }
+}
+@keyframes foglayer_03_opacity {
+  0% { opacity: .8; }
+  27% { opacity: .2; }
+  52% { opacity: .6; }
+  68% { opacity: .3; }
+  100% { opacity: .8; }
+}
+@keyframes foglayer_moveme {
+  0% { left: 0; }
+  100% { left: -100%; }
+}
+
+	</style>

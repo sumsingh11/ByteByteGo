@@ -1,0 +1,65 @@
+<?php
+$customlink = EX_WPFood_customlink(get_the_ID());
+global $number_excerpt,$product,$img_size,$hide_atc;
+$order_price = $product->get_price();
+$category = get_the_terms(get_the_ID(),'product_cat');
+$menu ='';
+if(!empty($category)){
+  foreach($category as $cd){
+    $cat = get_category( $cd );
+    $menu .= '<span>'.$cat->name.'</span>';
+  }
+}
+$custom_price = get_post_meta( get_the_ID(), 'exwoofood_custom_price', true );
+$price = exwoofood_price_with_currency();
+if ($custom_price != '') {
+  $price = $custom_price;
+}
+$id = 'ctc-'.rand(1,10000).'-'.get_the_ID();
+if($img_size==''){$img_size = 'exwoofood_80x80';}
+$itclass = apply_filters('exwf_item_css_class','',$product);
+?>
+<tr data-id_food="<?php echo get_the_ID()?>" class="<?php echo esc_attr($itclass)?>" id="<?php echo esc_attr($id);?>">
+  <td><a href="<?php echo esc_url($customlink); ?>"><?php the_post_thumbnail($img_size); ?><?php exwf_icon_color(get_the_ID()); ?></a></td>
+  <td id="extd-<?php echo get_the_ID()?>" class="ex-fd-name" data-sort="<?php echo esc_attr(get_the_title());?>">
+    <?php echo '<div class="item-grid tppost-'.get_the_ID().'" ';?>
+      <div class="exp-arrow">
+        <h3><a href="<?php echo esc_url($customlink); ?>"><?php the_title(); ?></a></h3>
+
+        <?php if($number_excerpt != '0'){?>
+          <?php if(has_excerpt(get_the_ID())){
+            if($number_excerpt=='full'){
+              $excerpt = get_the_excerpt();
+              ?><div><?php echo wp_kses_post($excerpt); ?></div><?php
+            }else if($number_excerpt!='0'){
+              $excerpt = wp_trim_words(get_the_excerpt(),$number_excerpt,'...');
+              ?><div><?php echo wp_kses_post($excerpt); ?></div><?php
+            }
+          } ?>  
+        <?php }?>
+      </div>
+    </div>
+  </td>
+  <td class="exfd-price" data-sort="<?php echo esc_attr($order_price);?>">
+    <div class="exfd-price-detail">
+    <?php echo wp_kses_post($price);?>
+    </div>
+  </td>
+  <?php if($hide_atc!='yes'){ ?>
+    <td class="ex-fd-table-order">
+      <?php exwf_custom_color('table','',$id);?>
+        <?php 
+        if(exwf_check_open_close_time(get_the_ID())){
+            echo '<div class="ex-hidden">'; exwoofood_booking_button_html(1); echo '</div>'; 
+        }else{
+            echo '<div class="ex-hidden"><a href="'.get_the_permalink(get_the_ID()).'" class="exstyle-1-button"></a></div>'; 
+        }
+        $prod = wc_get_product(get_the_ID());
+        if ( is_object($prod) && method_exists( $prod, 'get_stock_status' ) && $prod->get_stock_status()=='outofstock' ) {
+            echo '<span>'.esc_html__( 'Sold Out', 'woocommerce-food' ).'</span>';
+        }else{
+            echo '<button class="exfd_modal_click exfd-choice" data="food_id='.esc_attr(get_the_ID()).'&food_qty=1"><div class="exfd-icon-plus"></div></button>';
+        }?> 
+    </td>
+  <?php }?>
+</tr>

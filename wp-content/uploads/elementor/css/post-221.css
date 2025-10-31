@@ -1,0 +1,18 @@
+.elementor-221 .elementor-element.elementor-element-e9f5c4f{--display:flex;}/* Start custom CSS for html, class: .elementor-element-30ae348 */.reservation_section{
+      z-index: 999;
+    position: relative;
+    background: #fff;
+    padding: 10px;
+    border-radius: 5px;
+}
+canvas{
+        background: #3bff3b52;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9;
+}
+
+.elementor.elementor-221{
+    max-width: unset
+}/* End custom CSS */

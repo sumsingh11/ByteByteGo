@@ -1,0 +1,23 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Add your CSS code here.
+
+For example:
+.example {
+    color: red;
+}
+
+For brushing up on your CSS knowledge, check out http://www.w3schools.com/css/css_syntax.asp
+
+End of comment */ 
+
+footer{
+	background: #000;
+    color: #fff;
+	    z-index: 999;
+    position: relative;
+}
+footer .wp-block-group.alignwide.is-layout-flow.wp-block-group-is-layout-flow{
+	display:none;
+}</style>
+<!-- end Simple Custom CSS and JS -->
